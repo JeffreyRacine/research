@@ -3,13 +3,79 @@ title: "R Packages"
 bibliography: references.bib
 ---
 
+The current CRAN releases are `np`
+`{{< var current-releases.np.version >}}` and `npRmpi`
+`{{< var current-releases.npRmpi.version >}}` (both published
+{{< var current-releases.np.published >}}), and `crs`
+`{{< var current-releases.crs.version >}}` (published
+{{< var current-releases.crs.published >}}).
+
+## Package reach
+
+These indicators complement the methodological record below by summarizing use
+of the three packages. They update daily without rebuilding this website.
+
+```{=html}
+<div class="research-package-reach" data-package-reach
+     data-endpoint="https://gallery-analytics.gallery-analytics-worker.workers.dev/v1/package-reach">
+<p class="research-metrics__status" data-package-status role="status" aria-live="polite">
+Loading the current package summary...
+</p>
+
+<div data-package-content hidden>
+<div class="research-scroll-table research-package-reach__table">
+<table>
+<colgroup>
+<col class="research-package-reach__package">
+<col class="research-package-reach__downloads">
+<col class="research-package-reach__downloads">
+<col class="research-package-reach__percentile">
+<col class="research-package-reach__rank">
+<col class="research-package-reach__dependencies">
+<col class="research-package-reach__dependencies">
+</colgroup>
+<thead>
+<tr>
+<th scope="col" rowspan="2">Package</th>
+<th scope="colgroup" colspan="2">CRAN mirror downloads</th>
+<th scope="colgroup" colspan="2">Latest daily CRAN position</th>
+<th scope="colgroup" colspan="2">Reverse dependencies</th>
+</tr>
+<tr class="research-package-reach__subhead">
+<th scope="col">30 days</th>
+<th scope="col">365 days</th>
+<th scope="col">Percentile</th>
+<th scope="col">Rank</th>
+<th scope="col">Required</th>
+<th scope="col">All</th>
+</tr>
+</thead>
+<tbody data-package-table></tbody>
+</table>
+</div>
+</div>
+
+<noscript>
+<p class="research-metrics__status research-metrics__status--unavailable">
+The current package summary requires JavaScript. Package profiles remain
+available from CRAN, R Observatory, and R-universe.
+</p>
+</noscript>
+</div>
+```
+
+Download counts are requests recorded by the `cloud.r-project.org` mirror,
+via [cranlogs](https://r-hub.github.io/cranlogs/), rather than total CRAN
+downloads, installations, or users. The percentile uses
+[`packageRank`](https://CRAN.R-project.org/package=packageRank); reverse
+dependencies are direct CRAN relationships. These are indicators of reach, not
+software quality.
+
 ## `np` and `npRmpi`
 
 The `np` package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.
 
-As of Friday, May 15, 2026, the current CRAN release line is `np`
-`0.70-2`, `npRmpi` `0.70-2`, and `crs` `0.15-43`. `npRmpi` is the
-MPI-aware companion to `np` for larger jobs and explicit
+`npRmpi` is the MPI-aware companion to `np` for larger jobs and explicit
 message-passing workflows.
 
 ::: {.resource-card}
@@ -60,7 +126,7 @@ that current public plotting surface.
 
 The `crs` package implements multivariate regression splines, including
 quantile regression splines and support for continuous and categorical
-predictors. The current CRAN release line is `crs` `0.15-43`.
+predictors.
 
 ::: {.resource-card}
 ### Package Pointers
@@ -104,3 +170,5 @@ The `hr` package implements the Hansen-Racine bootstrap model-average unit-root 
 As of Stata 15, Stata users have access to mixed-datatype kernel regression methods through `npregress`. It is the Stata counterpart to `npreg` in the R package `np`, with different defaults and options.
 
 - [Stata `npregress` manual](https://www.stata.com/manuals15/rnpregress.pdf)
+
+<script type="module" src="www/js/research-metrics.js"></script>

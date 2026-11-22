@@ -9,3 +9,6 @@ For current institutional information, see my [McMaster profile](https://experts
 You can contact me at [racinej@mcmaster.ca](mailto:racinej@mcmaster.ca).
 
 This Research site is intended as the corpus-level companion to my books and software. It points readers to public book resources, software documentation, package repositories, and teaching-material request instructions.
+
+Aggregated, privacy-preserving [site-usage indicators](site_usage.qmd) are
+available for readers interested in the reach of these public resources.

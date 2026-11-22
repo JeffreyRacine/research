@@ -1,0 +1,96 @@
+---
+title: "Site Usage"
+---
+
+This page summarizes how readers are finding and using the Research site.
+Counts are aggregated by Cloudflare Web Analytics and refreshed automatically
+several times each day.
+
+```{=html}
+<div class="research-usage" data-research-usage
+     data-path-prefix="/research/"
+     data-endpoint="https://gallery-analytics.gallery-analytics-worker.workers.dev/v1/research-summary">
+<p class="research-metrics__status" data-usage-status role="status" aria-live="polite">
+Loading the current usage summary...
+</p>
+
+<div data-usage-content hidden>
+<div class="research-metrics__totals" aria-label="Research site usage totals">
+<dl class="research-metrics__metric">
+<dt>Visits, last 7 days</dt>
+<dd data-metric="visits-7">0</dd>
+</dl>
+<dl class="research-metrics__metric">
+<dt>Page views, last 7 days</dt>
+<dd data-metric="pageviews-7">0</dd>
+</dl>
+<dl class="research-metrics__metric">
+<dt>Visits, last 30 days</dt>
+<dd data-metric="visits-30">0</dd>
+</dl>
+<dl class="research-metrics__metric">
+<dt>Page views, last 30 days</dt>
+<dd data-metric="pageviews-30">0</dd>
+</dl>
+</div>
+
+<h2>Most visited pages</h2>
+<div class="research-scroll-table research-metrics__table">
+<table>
+<thead><tr><th scope="col">Research page</th><th scope="col">Page views</th></tr></thead>
+<tbody data-table="pages"></tbody>
+</table>
+</div>
+
+<div class="research-metrics__columns">
+<section>
+<h2>Visitor countries</h2>
+<div class="research-metrics__table">
+<table>
+<thead><tr><th scope="col">Country</th><th scope="col">Visits</th></tr></thead>
+<tbody data-table="countries"></tbody>
+</table>
+</div>
+</section>
+<section>
+<h2>Referring sites</h2>
+<div class="research-metrics__table">
+<table>
+<thead><tr><th scope="col">Referrer</th><th scope="col">Visits</th></tr></thead>
+<tbody data-table="referrers"></tbody>
+</table>
+</div>
+</section>
+</div>
+
+<p class="research-metrics__sampling" data-usage-sampling hidden>
+Cloudflare applied adaptive sampling to at least one displayed aggregate; the
+reported counts are sampling-adjusted estimates.
+</p>
+</div>
+
+<noscript>
+<p class="research-metrics__status research-metrics__status--unavailable">
+The current usage summary requires JavaScript. All Research materials remain
+available without it.
+</p>
+</noscript>
+</div>
+```
+
+## Interpreting the counts
+
+A **page view** records a successfully loaded Research page. A **visit** may
+include several page views; these are not labelled as unique visitors.
+Research-specific tracking began on November 22, 2026, so no earlier Research
+traffic is included.
+
+Cloudflare Web Analytics is browser-based and can omit readers who block
+JavaScript or analytics requests. Recognized bots are excluded. Countries and
+referring sites with fewer than five visits are not displayed, and the public
+summary contains no raw IP addresses, query strings, or individual visit
+records.
+
+For package downloads and reverse dependencies, see [R Packages](software.qmd#package-reach).
+
+<script type="module" src="www/js/research-metrics.js"></script>

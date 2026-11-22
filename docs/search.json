@@ -70,7 +70,18 @@
     "href": "software.html",
     "title": "R Packages",
     "section": "",
-    "text": "The np package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.\nAs of Friday, May 15, 2026, the current CRAN release line is np 0.70-2, npRmpi 0.70-2, and crs 0.15-43. npRmpi is the MPI-aware companion to np for larger jobs and explicit message-passing workflows.\n\n\n\nnp on CRAN\nnpRmpi on CRAN\nnp changelog on CRAN\nnpRmpi changelog on CRAN\nnp package page (documentation, vignettes, materials)\nnp reference manual\nnpRmpi package page (documentation, vignette, materials)\nnpRmpi reference manual\nnp source repository\nnpRmpi source branch\nGallery examples for np, npRmpi, and crs\n\n\nThe original package article is Hayfield and Racine (2008). See also the October 2007 R News article PDF, the current entropy vignette on CRAN, and the accompanying R code.\nReviews appeared in the Journal of Applied Econometrics for np and npRmpi.\n\n\n\n\n\n\nNoteCurrent plotting interface\n\n\n\nThe plotting-interface redesign is now part of the current public np / npRmpi release surface. Users should expect public plotting controls such as errors, bootstrap, band, data_rug, data_overlay, and other snake_case argument names. The Gallery of Code reflects that current public plotting surface.\n\n\n\n\n\n\n\n\n\n\n\n\nFamily\nTypical Functions\nNotes\n\n\n\n\nKernel regression\nnpreg, npregbw\nConditional mean estimation and prediction for mixed data.\n\n\nUnconditional density/distribution\nnpudens, npudensbw, npudist, npudistbw\nDensity and distribution estimation with continuous and discrete variables.\n\n\nConditional density/distribution\nnpcdens, npcdensbw, npcdist, npcdistbw\nConditional PDF/CDF workflows, including quantile-related use cases.\n\n\nQuantile regression\nnpqreg\nNonparametric conditional quantiles derived from conditional distribution machinery.\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nPartially linear, single-index, and smooth-coefficient model families.\n\n\nSpecification and inference\npackage tests and vignettes\nEntropy, significance, and related inferential procedures.\n\n\n\nnpRmpi is the parallel sibling for larger jobs and MPI-aware workflows. It should be viewed as a companion implementation for computationally intensive tasks, not as a separate methodology.",
+    "text": "The current CRAN releases are np 0.80-2 and npRmpi 0.80-2 (both published November 13, 2026), and crs 0.15-46 (published August 19, 2026).",
+    "crumbs": [
+      "Research",
+      "R Packages"
+    ]
+  },
+  {
+    "objectID": "software.html#package-reach",
+    "href": "software.html#package-reach",
+    "title": "R Packages",
+    "section": "Package reach",
+    "text": "Package reach\nThese indicators complement the methodological record below by summarizing use of the three packages. They update daily without rebuilding this website.\n\n\nLoading the current package summary...\n\n\n\n\n\n\n\n\nPackage\nCRAN mirror downloads\nLatest daily CRAN position\nReverse dependencies\n\n\n30 days\n365 days\nPercentile\nRank\nRequired\nAll\n\n\n\n\n\n\n\n\n\n\n\nThe current package summary requires JavaScript. Package profiles remain\navailable from CRAN, R Observatory, and R-universe.\n\n\n\nDownload counts are requests recorded by the cloud.r-project.org mirror, via cranlogs, rather than total CRAN downloads, installations, or users. The percentile uses packageRank; reverse dependencies are direct CRAN relationships. These are indicators of reach, not software quality.",
     "crumbs": [
       "Research",
       "R Packages"
@@ -80,8 +91,8 @@
     "objectID": "software.html#np-and-nprmpi",
     "href": "software.html#np-and-nprmpi",
     "title": "R Packages",
-    "section": "",
-    "text": "The np package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.\nAs of Friday, May 15, 2026, the current CRAN release line is np 0.70-2, npRmpi 0.70-2, and crs 0.15-43. npRmpi is the MPI-aware companion to np for larger jobs and explicit message-passing workflows.\n\n\n\nnp on CRAN\nnpRmpi on CRAN\nnp changelog on CRAN\nnpRmpi changelog on CRAN\nnp package page (documentation, vignettes, materials)\nnp reference manual\nnpRmpi package page (documentation, vignette, materials)\nnpRmpi reference manual\nnp source repository\nnpRmpi source branch\nGallery examples for np, npRmpi, and crs\n\n\nThe original package article is Hayfield and Racine (2008). See also the October 2007 R News article PDF, the current entropy vignette on CRAN, and the accompanying R code.\nReviews appeared in the Journal of Applied Econometrics for np and npRmpi.\n\n\n\n\n\n\nNoteCurrent plotting interface\n\n\n\nThe plotting-interface redesign is now part of the current public np / npRmpi release surface. Users should expect public plotting controls such as errors, bootstrap, band, data_rug, data_overlay, and other snake_case argument names. The Gallery of Code reflects that current public plotting surface.\n\n\n\n\n\n\n\n\n\n\n\n\nFamily\nTypical Functions\nNotes\n\n\n\n\nKernel regression\nnpreg, npregbw\nConditional mean estimation and prediction for mixed data.\n\n\nUnconditional density/distribution\nnpudens, npudensbw, npudist, npudistbw\nDensity and distribution estimation with continuous and discrete variables.\n\n\nConditional density/distribution\nnpcdens, npcdensbw, npcdist, npcdistbw\nConditional PDF/CDF workflows, including quantile-related use cases.\n\n\nQuantile regression\nnpqreg\nNonparametric conditional quantiles derived from conditional distribution machinery.\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nPartially linear, single-index, and smooth-coefficient model families.\n\n\nSpecification and inference\npackage tests and vignettes\nEntropy, significance, and related inferential procedures.\n\n\n\nnpRmpi is the parallel sibling for larger jobs and MPI-aware workflows. It should be viewed as a companion implementation for computationally intensive tasks, not as a separate methodology.",
+    "section": "np and npRmpi",
+    "text": "np and npRmpi\nThe np package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.\nnpRmpi is the MPI-aware companion to np for larger jobs and explicit message-passing workflows.\n\nPackage Pointers\n\nnp on CRAN\nnpRmpi on CRAN\nnp changelog on CRAN\nnpRmpi changelog on CRAN\nnp package page (documentation, vignettes, materials)\nnp reference manual\nnpRmpi package page (documentation, vignette, materials)\nnpRmpi reference manual\nnp source repository\nnpRmpi source branch\nGallery examples for np, npRmpi, and crs\n\n\nThe original package article is Hayfield and Racine (2008). See also the October 2007 R News article PDF, the current entropy vignette on CRAN, and the accompanying R code.\nReviews appeared in the Journal of Applied Econometrics for np and npRmpi.\n\n\n\n\n\n\nNoteCurrent plotting interface\n\n\n\nThe plotting-interface redesign is now part of the current public np / npRmpi release surface. Users should expect public plotting controls such as errors, bootstrap, band, data_rug, data_overlay, and other snake_case argument names. The Gallery of Code reflects that current public plotting surface.\n\n\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Functions\nNotes\n\n\n\n\nKernel regression\nnpreg, npregbw\nConditional mean estimation and prediction for mixed data.\n\n\nUnconditional density/distribution\nnpudens, npudensbw, npudist, npudistbw\nDensity and distribution estimation with continuous and discrete variables.\n\n\nConditional density/distribution\nnpcdens, npcdensbw, npcdist, npcdistbw\nConditional PDF/CDF workflows, including quantile-related use cases.\n\n\nQuantile regression\nnpqreg\nNonparametric conditional quantiles derived from conditional distribution machinery.\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nPartially linear, single-index, and smooth-coefficient model families.\n\n\nSpecification and inference\npackage tests and vignettes\nEntropy, significance, and related inferential procedures.\n\n\n\nnpRmpi is the parallel sibling for larger jobs and MPI-aware workflows. It should be viewed as a companion implementation for computationally intensive tasks, not as a separate methodology.",
     "crumbs": [
       "Research",
       "R Packages"
@@ -92,7 +103,7 @@
     "href": "software.html#crs",
     "title": "R Packages",
     "section": "crs",
-    "text": "crs\nThe crs package implements multivariate regression splines, including quantile regression splines and support for continuous and categorical predictors. The current CRAN release line is crs 0.15-43.\n\nPackage Pointers\n\ncrs on CRAN\ncrs changelog on CRAN\ncrs package page (documentation, vignette, materials)\ncrs reference manual\ncrs source repository\n\n\nThe package article is Nie and Racine (2012), published in The R Journal article page and PDF.\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Use\nNotes\n\n\n\n\nCategorical regression splines\nMixed continuous/categorical predictors\nCore crs workflow.\n\n\nQuantile regression splines\nConditional quantile surfaces\nAvailable through quantile-oriented spline routes.\n\n\nModel selection and smoothing\nData-driven spline specification\nComplements the kernel-smoothing philosophy in np.",
+    "text": "crs\nThe crs package implements multivariate regression splines, including quantile regression splines and support for continuous and categorical predictors.\n\nPackage Pointers\n\ncrs on CRAN\ncrs changelog on CRAN\ncrs package page (documentation, vignette, materials)\ncrs reference manual\ncrs source repository\n\n\nThe package article is Nie and Racine (2012), published in The R Journal article page and PDF.\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Use\nNotes\n\n\n\n\nCategorical regression splines\nMixed continuous/categorical predictors\nCore crs workflow.\n\n\nQuantile regression splines\nConditional quantile surfaces\nAvailable through quantile-oriented spline routes.\n\n\nModel selection and smoothing\nData-driven spline specification\nComplements the kernel-smoothing philosophy in np.",
     "crumbs": [
       "Research",
       "R Packages"
@@ -121,135 +132,69 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jeffrey S. Racine Research",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "Pointers, companion materials, and software links for nonparametric econometrics, reproducible econometrics, semiparametric methods, and the R packages that support this work.",
+    "text": "This site is hosted on GitHub Pages and is linked to from my main academic and professional profile.\nFor current institutional information, see my McMaster profile. For package-oriented examples and current code snippets, see the Gallery of Code.\nYou can contact me at racinej@mcmaster.ca.\nThis Research site is intended as the corpus-level companion to my books and software. It points readers to public book resources, software documentation, package repositories, and teaching-material request instructions.\nAggregated, privacy-preserving site-usage indicators are available for readers interested in the reach of these public resources.\n\n\n\n Back to top",
     "crumbs": [
       "Research",
-      "Overview"
+      "About"
     ]
   },
   {
-    "objectID": "index.html#at-a-glance",
-    "href": "index.html#at-a-glance",
-    "title": "Jeffrey S. Racine Research",
-    "section": "At A Glance",
-    "text": "At A Glance\n\n\n\nBooks\nCompanion pointers for the Cambridge, Oxford, and Princeton books, including errata, public code archives, tables of contents, and instructor-material notes.\nBooks and monographs\n\n\n\nResearch Contributions Map\nA guide to how the books, articles, examples, and R packages fit together across kernel methods, splines, mixed data, and reproducible computation.\nResearch contributions map\n\n\n\n\n\n\nReader Pathways\nShort routes through the corpus for students, instructors, applied researchers, package users, and method developers.\nReader pathways\n\n\n\nSoftware\nCurrent links for np, npRmpi, crs, and legacy package materials, with CRAN, GitHub, manuals, vignettes, and review articles.\nR packages\n\n\n\nTeaching\nPublic downloads and a clear note on instructor-only materials for adopted courses, without mixing private course files into the public site.\nTeaching materials\n\n\n\n\n\n\nDownloads\nLocal PDFs, code archives, errata, manuals, and teaching-adjacent resources gathered from the older research page.\nDownloads and teaching\n\n\n\nGallery\nThe Gallery is the code-first companion for worked examples, package-oriented snippets, and current usage notes.\nGallery of Code",
-    "crumbs": [
-      "Research",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "index.html#research-thread",
-    "href": "index.html#research-thread",
-    "title": "Jeffrey S. Racine Research",
-    "section": "Research Thread",
-    "text": "Research Thread\nMuch of the material collected here is tied to three overlapping themes:\n\nnonparametric and semiparametric econometric methods for mixed continuous and categorical data;\nreproducible computational econometrics in R, from core R workflows to robust inference and time series;\nsoftware implementation, documentation, and applied workflows around np, npRmpi, and crs.\n\nThe companion Gallery of Code is the practical example layer. This research site is the bibliographic and resource layer: book links, package references, auxiliary downloads, and durable pointers.",
-    "crumbs": [
-      "Research",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "index.html#navigation-guidance",
-    "href": "index.html#navigation-guidance",
-    "title": "Jeffrey S. Racine Research",
-    "section": "Navigation Guidance",
-    "text": "Navigation Guidance\nStart with Reader Pathways if you want a guided route by audience. Use Books and Monographs if you are looking for a publication or companion file. Use the Research Contributions Map if you want to know which book or package is closest to a topic. Use R Packages for software entry points, current package versions, manuals, vignettes, and source repositories.",
-    "crumbs": [
-      "Research",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "index.html#core-references",
-    "href": "index.html#core-references",
-    "title": "Jeffrey S. Racine Research",
-    "section": "Core References",
-    "text": "Core References\n\nRacine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R.\nRacine, J.S. (2019b), Reproducible Econometrics Using R.\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice.\nHayfield, T. and J.S. Racine (2008), “Nonparametric Econometrics: The np Package.”\nNie, Z. and J.S. Racine (2012), “The crs Package: Nonparametric Regression Splines for Continuous and Categorical Predictors.”",
-    "crumbs": [
-      "Research",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "index.html#quick-links",
-    "href": "index.html#quick-links",
-    "title": "Jeffrey S. Racine Research",
-    "section": "Quick Links",
-    "text": "Quick Links\n\n\n\nDestination\nLink\n\n\n\n\nMcMaster profile\nexperts.mcmaster.ca/display/racinej\n\n\nGallery of Code\njeffreyracine.github.io/gallery\n\n\nnp on CRAN\ncran.r-project.org/package=np\n\n\nnpRmpi on CRAN\ncran.r-project.org/package=npRmpi\n\n\ncrs on CRAN\ncran.r-project.org/package=crs\n\n\nnp source\ngithub.com/JeffreyRacine/R-Package-np\n\n\nnpRmpi source\ngithub.com/JeffreyRacine/R-Package-np/tree/npRmpi\n\n\ncrs source\ngithub.com/JeffreyRacine/R-Package-crs",
-    "crumbs": [
-      "Research",
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "books.html",
-    "href": "books.html",
-    "title": "Books and Monographs",
+    "objectID": "corpus.html",
+    "href": "corpus.html",
+    "title": "Research Contributions Map",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
+    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
     "crumbs": [
       "Research",
-      "Books and Monographs"
+      "Research Contributions Map"
     ]
   },
   {
-    "objectID": "books.html#books",
-    "href": "books.html#books",
-    "title": "Books and Monographs",
+    "objectID": "corpus.html#how-the-corpus-fits-together",
+    "href": "corpus.html#how-the-corpus-fits-together",
+    "title": "Research Contributions Map",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
+    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
     "crumbs": [
       "Research",
-      "Books and Monographs"
+      "Research Contributions Map"
     ]
   },
   {
-    "objectID": "books.html#topic-guides",
-    "href": "books.html#topic-guides",
-    "title": "Books and Monographs",
-    "section": "Topic Guides",
-    "text": "Topic Guides\n\nCambridge: Advanced Nonparametric Econometrics\nThe Cambridge book is the most direct companion for modern np / npRmpi work. Its manuscript source covers:\n\nR, RStudio, TeX, Git, and reproducible book workflows;\ndiscrete probability, continuous density and distribution functions, and mixed-data density/distribution methods;\nconditional moment functions, conditional mean regression, conditional variance, conditional density and distribution functions;\nsemiparametric conditional mean models and conditional mean models with endogenous predictors;\ncomputational considerations and practicum material.\n\nPublic-facing companion files are listed on Downloads and Teaching. Instructor-only teaching materials remain available by request.\n\n\nOxford: Reproducible Econometrics Using R\nThe Oxford book is the broad reproducible-computation companion. Its source structure covers:\n\nR, RStudio, TeX, and Git workflows;\nmaximum likelihood estimation and inference;\nrobust parametric estimation and robust inference, including bootstrap and jackknife material;\nmodel uncertainty and model averaging;\nlinear time series methods, including ARIMA, random walks, unit roots, and spurious relationships;\nregression splines and quadratic programming.\n\nThis book is the natural bridge between econometric practice and the reproducible workflow conventions reflected in the package ecosystem.\n\n\nPrinceton: Nonparametric Econometrics\nThe Princeton book remains the theory-and-practice foundation for many estimators implemented in np and npRmpi. The local book corpus includes source and companion material for kernel density, conditional density, CDF/quantile material, censored models, endogenous dependent variables, panel material, mixed smoothing, testing, and applied examples.\nPublic companion files currently surfaced here include the table of contents, errata, Chapter 1, odd-question solutions, and applied-question code.",
+    "objectID": "corpus.html#reading-paths",
+    "href": "corpus.html#reading-paths",
+    "title": "Research Contributions Map",
+    "section": "Reading Paths",
+    "text": "Reading Paths\nFor audience-specific routes through the corpus, see Reader Pathways.\n\nFor Nonparametric Econometrics\nStart with Li and Racine (2007) for the broad theoretical foundation, then use Racine (2019a) for a replicable R-centered treatment of advanced topics. The np package article (2008) and package vignettes connect these methods to day-to-day R workflows.\n\n\nFor Reproducible Econometrics\nStart with Racine (2019b) for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. Use the Downloads and Teaching page for public errata and companion code.\n\n\nFor Package Users\nUse the R Packages page for current package links, package versions, CRAN/manual/vignette pointers, and GitHub source repositories. Use the Gallery of Code for worked examples and current package-oriented snippets.",
     "crumbs": [
       "Research",
-      "Books and Monographs"
+      "Research Contributions Map"
     ]
   },
   {
-    "objectID": "books.html#monograph",
-    "href": "books.html#monograph",
-    "title": "Books and Monographs",
-    "section": "Monograph",
-    "text": "Monograph\nRacine, J.S. (2008), Nonparametric Econometrics: A Primer, Foundations and Trends in Econometrics, 3(1), 1-88. DOI link.\nThe R code used to replicate examples in the primer is available as a zip archive.\nAn edited Russian translation appeared as Racine, J.S. (2008), “Nonparametric Econometrics: A Primer”, Quantile, Number 4, 7-56.",
+    "objectID": "corpus.html#public-versus-instructor-materials",
+    "href": "corpus.html#public-versus-instructor-materials",
+    "title": "Research Contributions Map",
+    "section": "Public Versus Instructor Materials",
+    "text": "Public Versus Instructor Materials\nThe public site should surface durable public materials: publisher links, errata, companion code, public manuals, vignettes, package articles, and selected solution material that is already intended for public use.\nInstructor-only material, including full solutions manuals, exams, assignments, and private slide decks for adopting instructors, should be described here but not published directly unless explicitly intended for public distribution.",
     "crumbs": [
       "Research",
-      "Books and Monographs"
+      "Research Contributions Map"
     ]
   },
   {
-    "objectID": "books.html#edited-volumes",
-    "href": "books.html#edited-volumes",
-    "title": "Books and Monographs",
-    "section": "Edited Volumes",
-    "text": "Edited Volumes\n\nOxford Handbook of Semiparametric and Nonparametric Econometric Methods, edited by Jeffrey S. Racine, Liangjun Su, and Aman Ullah, Oxford University Press, 2014.\nAdvances In Econometrics: Nonparametric Econometric Methods, Volume 25, edited by Qi Li and Jeffrey S. Racine, Emerald, 2009.",
+    "objectID": "corpus.html#site-maintenance-guidance",
+    "href": "corpus.html#site-maintenance-guidance",
+    "title": "Research Contributions Map",
+    "section": "Site Maintenance Guidance",
+    "text": "Site Maintenance Guidance\nFor future updates, this Research site should stay organized around durable reader questions:\n\nWhich book or package should I start with?\nWhere are the public companion files?\nWhich software implements a given method family?\nWhich materials are public, and which require an instructor request?\nHow does this site relate to the package Gallery?\n\nThe Gallery can stay code-first; this site should stay corpus-first.",
     "crumbs": [
       "Research",
-      "Books and Monographs"
-    ]
-  },
-  {
-    "objectID": "books.html#princeton-companion-files",
-    "href": "books.html#princeton-companion-files",
-    "title": "Books and Monographs",
-    "section": "Princeton Companion Files",
-    "text": "Princeton Companion Files\n\nChapter 1\nSolutions to odd-numbered questions\nR code for applied questions\n\nA solution manual containing code and answers to all questions is available to instructors upon request. Please email a course syllabus and surface mailing address.",
-    "crumbs": [
-      "Research",
-      "Books and Monographs"
+      "Research Contributions Map"
     ]
   },
   {
@@ -319,69 +264,157 @@
     ]
   },
   {
-    "objectID": "corpus.html",
-    "href": "corpus.html",
-    "title": "Research Contributions Map",
+    "objectID": "books.html",
+    "href": "books.html",
+    "title": "Books and Monographs",
     "section": "",
-    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
     "crumbs": [
       "Research",
-      "Research Contributions Map"
+      "Books and Monographs"
     ]
   },
   {
-    "objectID": "corpus.html#how-the-corpus-fits-together",
-    "href": "corpus.html#how-the-corpus-fits-together",
-    "title": "Research Contributions Map",
+    "objectID": "books.html#books",
+    "href": "books.html#books",
+    "title": "Books and Monographs",
     "section": "",
-    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
     "crumbs": [
       "Research",
-      "Research Contributions Map"
+      "Books and Monographs"
     ]
   },
   {
-    "objectID": "corpus.html#reading-paths",
-    "href": "corpus.html#reading-paths",
-    "title": "Research Contributions Map",
-    "section": "Reading Paths",
-    "text": "Reading Paths\nFor audience-specific routes through the corpus, see Reader Pathways.\n\nFor Nonparametric Econometrics\nStart with Li and Racine (2007) for the broad theoretical foundation, then use Racine (2019a) for a replicable R-centered treatment of advanced topics. The np package article (2008) and package vignettes connect these methods to day-to-day R workflows.\n\n\nFor Reproducible Econometrics\nStart with Racine (2019b) for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. Use the Downloads and Teaching page for public errata and companion code.\n\n\nFor Package Users\nUse the R Packages page for current package links, package versions, CRAN/manual/vignette pointers, and GitHub source repositories. Use the Gallery of Code for worked examples and current package-oriented snippets.",
+    "objectID": "books.html#topic-guides",
+    "href": "books.html#topic-guides",
+    "title": "Books and Monographs",
+    "section": "Topic Guides",
+    "text": "Topic Guides\n\nCambridge: Advanced Nonparametric Econometrics\nThe Cambridge book is the most direct companion for modern np / npRmpi work. Its manuscript source covers:\n\nR, RStudio, TeX, Git, and reproducible book workflows;\ndiscrete probability, continuous density and distribution functions, and mixed-data density/distribution methods;\nconditional moment functions, conditional mean regression, conditional variance, conditional density and distribution functions;\nsemiparametric conditional mean models and conditional mean models with endogenous predictors;\ncomputational considerations and practicum material.\n\nPublic-facing companion files are listed on Downloads and Teaching. Instructor-only teaching materials remain available by request.\n\n\nOxford: Reproducible Econometrics Using R\nThe Oxford book is the broad reproducible-computation companion. Its source structure covers:\n\nR, RStudio, TeX, and Git workflows;\nmaximum likelihood estimation and inference;\nrobust parametric estimation and robust inference, including bootstrap and jackknife material;\nmodel uncertainty and model averaging;\nlinear time series methods, including ARIMA, random walks, unit roots, and spurious relationships;\nregression splines and quadratic programming.\n\nThis book is the natural bridge between econometric practice and the reproducible workflow conventions reflected in the package ecosystem.\n\n\nPrinceton: Nonparametric Econometrics\nThe Princeton book remains the theory-and-practice foundation for many estimators implemented in np and npRmpi. The local book corpus includes source and companion material for kernel density, conditional density, CDF/quantile material, censored models, endogenous dependent variables, panel material, mixed smoothing, testing, and applied examples.\nPublic companion files currently surfaced here include the table of contents, errata, Chapter 1, odd-question solutions, and applied-question code.",
     "crumbs": [
       "Research",
-      "Research Contributions Map"
+      "Books and Monographs"
     ]
   },
   {
-    "objectID": "corpus.html#public-versus-instructor-materials",
-    "href": "corpus.html#public-versus-instructor-materials",
-    "title": "Research Contributions Map",
-    "section": "Public Versus Instructor Materials",
-    "text": "Public Versus Instructor Materials\nThe public site should surface durable public materials: publisher links, errata, companion code, public manuals, vignettes, package articles, and selected solution material that is already intended for public use.\nInstructor-only material, including full solutions manuals, exams, assignments, and private slide decks for adopting instructors, should be described here but not published directly unless explicitly intended for public distribution.",
+    "objectID": "books.html#monograph",
+    "href": "books.html#monograph",
+    "title": "Books and Monographs",
+    "section": "Monograph",
+    "text": "Monograph\nRacine, J.S. (2008), Nonparametric Econometrics: A Primer, Foundations and Trends in Econometrics, 3(1), 1-88. DOI link.\nThe R code used to replicate examples in the primer is available as a zip archive.\nAn edited Russian translation appeared as Racine, J.S. (2008), “Nonparametric Econometrics: A Primer”, Quantile, Number 4, 7-56.",
     "crumbs": [
       "Research",
-      "Research Contributions Map"
+      "Books and Monographs"
     ]
   },
   {
-    "objectID": "corpus.html#site-maintenance-guidance",
-    "href": "corpus.html#site-maintenance-guidance",
-    "title": "Research Contributions Map",
-    "section": "Site Maintenance Guidance",
-    "text": "Site Maintenance Guidance\nFor future updates, this Research site should stay organized around durable reader questions:\n\nWhich book or package should I start with?\nWhere are the public companion files?\nWhich software implements a given method family?\nWhich materials are public, and which require an instructor request?\nHow does this site relate to the package Gallery?\n\nThe Gallery can stay code-first; this site should stay corpus-first.",
+    "objectID": "books.html#edited-volumes",
+    "href": "books.html#edited-volumes",
+    "title": "Books and Monographs",
+    "section": "Edited Volumes",
+    "text": "Edited Volumes\n\nOxford Handbook of Semiparametric and Nonparametric Econometric Methods, edited by Jeffrey S. Racine, Liangjun Su, and Aman Ullah, Oxford University Press, 2014.\nAdvances In Econometrics: Nonparametric Econometric Methods, Volume 25, edited by Qi Li and Jeffrey S. Racine, Emerald, 2009.",
     "crumbs": [
       "Research",
-      "Research Contributions Map"
+      "Books and Monographs"
     ]
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "books.html#princeton-companion-files",
+    "href": "books.html#princeton-companion-files",
+    "title": "Books and Monographs",
+    "section": "Princeton Companion Files",
+    "text": "Princeton Companion Files\n\nChapter 1\nSolutions to odd-numbered questions\nR code for applied questions\n\nA solution manual containing code and answers to all questions is available to instructors upon request. Please email a course syllabus and surface mailing address.",
+    "crumbs": [
+      "Research",
+      "Books and Monographs"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jeffrey S. Racine Research",
     "section": "",
-    "text": "This site is hosted on GitHub Pages and is linked to from my main academic and professional profile.\nFor current institutional information, see my McMaster profile. For package-oriented examples and current code snippets, see the Gallery of Code.\nYou can contact me at racinej@mcmaster.ca.\nThis Research site is intended as the corpus-level companion to my books and software. It points readers to public book resources, software documentation, package repositories, and teaching-material request instructions.\n\n\n\n Back to top",
+    "text": "Pointers, companion materials, and software links for nonparametric econometrics, reproducible econometrics, semiparametric methods, and the R packages that support this work.",
     "crumbs": [
       "Research",
-      "About"
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#at-a-glance",
+    "href": "index.html#at-a-glance",
+    "title": "Jeffrey S. Racine Research",
+    "section": "At A Glance",
+    "text": "At A Glance\n\n\n\nBooks\nCompanion pointers for the Cambridge, Oxford, and Princeton books, including errata, public code archives, tables of contents, and instructor-material notes.\nBooks and monographs\n\n\n\nResearch Contributions Map\nA guide to how the books, articles, examples, and R packages fit together across kernel methods, splines, mixed data, and reproducible computation.\nResearch contributions map\n\n\n\n\n\n\nReader Pathways\nShort routes through the corpus for students, instructors, applied researchers, package users, and method developers.\nReader pathways\n\n\n\nSoftware\nCurrent links for np, npRmpi, crs, and legacy package materials, with CRAN, GitHub, manuals, vignettes, and review articles.\nR packages\n\n\n\nTeaching\nPublic downloads and a clear note on instructor-only materials for adopted courses, without mixing private course files into the public site.\nTeaching materials\n\n\n\n\n\n\nDownloads\nLocal PDFs, code archives, errata, manuals, and teaching-adjacent resources gathered from the older research page.\nDownloads and teaching\n\n\n\nGallery\nThe Gallery is the code-first companion for worked examples, package-oriented snippets, and current usage notes.\nGallery of Code",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#research-thread",
+    "href": "index.html#research-thread",
+    "title": "Jeffrey S. Racine Research",
+    "section": "Research Thread",
+    "text": "Research Thread\nMuch of the material collected here is tied to three overlapping themes:\n\nnonparametric and semiparametric econometric methods for mixed continuous and categorical data;\nreproducible computational econometrics in R, from core R workflows to robust inference and time series;\nsoftware implementation, documentation, and applied workflows around np, npRmpi, and crs.\n\nThe companion Gallery of Code is the practical example layer. This research site is the bibliographic and resource layer: book links, package references, auxiliary downloads, and durable pointers.",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#navigation-guidance",
+    "href": "index.html#navigation-guidance",
+    "title": "Jeffrey S. Racine Research",
+    "section": "Navigation Guidance",
+    "text": "Navigation Guidance\nStart with Reader Pathways if you want a guided route by audience. Use Books and Monographs if you are looking for a publication or companion file. Use the Research Contributions Map if you want to know which book or package is closest to a topic. Use R Packages for software entry points, current package versions, manuals, vignettes, and source repositories.",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#core-references",
+    "href": "index.html#core-references",
+    "title": "Jeffrey S. Racine Research",
+    "section": "Core References",
+    "text": "Core References\n\nRacine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R.\nRacine, J.S. (2019b), Reproducible Econometrics Using R.\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice.\nHayfield, T. and J.S. Racine (2008), “Nonparametric Econometrics: The np Package.”\nNie, Z. and J.S. Racine (2012), “The crs Package: Nonparametric Regression Splines for Continuous and Categorical Predictors.”",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#quick-links",
+    "href": "index.html#quick-links",
+    "title": "Jeffrey S. Racine Research",
+    "section": "Quick Links",
+    "text": "Quick Links\n\n\n\nDestination\nLink\n\n\n\n\nMcMaster profile\nexperts.mcmaster.ca/display/racinej\n\n\nGallery of Code\njeffreyracine.github.io/gallery\n\n\nnp on CRAN\ncran.r-project.org/package=np\n\n\nnpRmpi on CRAN\ncran.r-project.org/package=npRmpi\n\n\ncrs on CRAN\ncran.r-project.org/package=crs\n\n\nnp source\ngithub.com/JeffreyRacine/R-Package-np\n\n\nnpRmpi source\ngithub.com/JeffreyRacine/R-Package-np/tree/npRmpi\n\n\ncrs source\ngithub.com/JeffreyRacine/R-Package-crs",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "site_usage.html",
+    "href": "site_usage.html",
+    "title": "Site Usage",
+    "section": "",
+    "text": "This page summarizes how readers are finding and using the Research site. Counts are aggregated by Cloudflare Web Analytics and refreshed automatically several times each day.",
+    "crumbs": [
+      "Research",
+      "Site Usage"
+    ]
+  },
+  {
+    "objectID": "site_usage.html#interpreting-the-counts",
+    "href": "site_usage.html#interpreting-the-counts",
+    "title": "Site Usage",
+    "section": "Interpreting the counts",
+    "text": "Interpreting the counts\nA page view records a successfully loaded Research page. A visit may include several page views; these are not labelled as unique visitors. Research-specific tracking began on November 22, 2026, so no earlier Research traffic is included.\nCloudflare Web Analytics is browser-based and can omit readers who block JavaScript or analytics requests. Recognized bots are excluded. Countries and referring sites with fewer than five visits are not displayed, and the public summary contains no raw IP addresses, query strings, or individual visit records.\nFor package downloads and reverse dependencies, see R Packages.",
+    "crumbs": [
+      "Research",
+      "Site Usage"
     ]
   },
   {
