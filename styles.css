@@ -215,7 +215,7 @@ a:focus {
 }
 
 .research-package-reach__table table {
-  min-width: 55rem;
+  min-width: 46rem;
   table-layout: fixed;
 }
 
@@ -247,23 +247,23 @@ a:focus {
 }
 
 .research-package-reach__package {
-  width: 16rem;
+  width: 11.5rem;
 }
 
 .research-package-reach__downloads {
-  width: 7rem;
+  width: 5.5rem;
 }
 
 .research-package-reach__percentile {
-  width: 6rem;
+  width: 5rem;
 }
 
 .research-package-reach__rank {
-  width: 9.5rem;
+  width: 8.5rem;
 }
 
 .research-package-reach__dependencies {
-  width: 5rem;
+  width: 4.25rem;
 }
 
 .research-package-reach__rank-value {
