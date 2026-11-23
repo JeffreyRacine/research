@@ -101,10 +101,9 @@ Reviews appeared in the *Journal of Applied Econometrics* for [`np`](https://onl
 ::: {.callout-note}
 ## Current plotting interface
 
-The plotting-interface redesign is now part of the current public
-`np` / `npRmpi` release surface. Users should expect public plotting
-controls such as `errors`, `bootstrap`, `band`, `data_rug`,
-`data_overlay`, and other `snake_case` argument names. The
+The current `np` / `npRmpi` release uses plot controls such as `errors`,
+`bootstrap`, `interval`, `band`, `data.rug`, and `data.overlay`. Here,
+`interval` selects the construction and `band` selects the coverage scope. The
 [Gallery of Code](https://jeffreyracine.github.io/gallery/) reflects
 that current public plotting surface.
 :::
