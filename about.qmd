@@ -2,13 +2,13 @@
 title: "About"
 ---
 
-This site is hosted on GitHub Pages and is linked to from my main academic and professional profile.
+This site brings together my books, companion files, and statistical software.
 
 For current institutional information, see my [McMaster profile](https://experts.mcmaster.ca/display/racinej). For package-oriented examples and current code snippets, see the [Gallery of Code](https://jeffreyracine.github.io/gallery/).
 
 You can contact me at [racinej@mcmaster.ca](mailto:racinej@mcmaster.ca).
 
-This Research site is intended as the corpus-level companion to my books and software. It points readers to public book resources, software documentation, package repositories, and teaching-material request instructions.
+See [Teaching and Downloads](resources.qmd) for companion files and instructor access, or [R Packages](software.qmd) for manuals, vignettes, and source code.
 
 Aggregated, privacy-preserving [site-usage indicators](site_usage.qmd) are
 available for readers interested in the reach of these public resources.

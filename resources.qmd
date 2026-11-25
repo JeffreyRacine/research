@@ -1,24 +1,37 @@
 ---
-title: "Downloads and Teaching"
+title: "Teaching and Downloads"
+aliases:
+  - teaching.html
 ---
+
+Find companion files for each book, package documentation, and instructions for
+[requesting instructor materials](#instructor-access).
 
 ## Book Companion Downloads
 
-| Resource | Type |
-|---|---|
-| [Nonparametric Econometrics: A Primer](www/ECO0301.pdf) | PDF |
-| [Primer replication code](www/primer_code.zip) | ZIP |
-| [Oxford errata](www/errata_Oxford.pdf) | PDF |
-| [Princeton table of contents](www/pup_toc.pdf) | PDF |
-| [Princeton errata](www/pup_errata.pdf) | PDF |
-| [Solutions to odd-numbered Princeton questions](www/Solutions_Odd.pdf) | PDF |
-| [Applied-question R code](www/Solutions_code.zip) | ZIP |
+### Cambridge: Advanced Nonparametric Econometrics {#cambridge-course-materials}
 
-## Public Access Notes
+- [Book and chapter list from Cambridge University Press](https://www.cambridge.org/core/books/an-introduction-to-the-advanced-theory-and-practice-of-nonparametric-econometrics/974161A820CE022349B95AF2320C25FA)
+- [Publisher excerpt](https://assets.cambridge.org/97811084/83407/excerpt/9781108483407_excerpt.pdf) (PDF)
 
-The downloads above are the public companion resources currently surfaced by this site. The larger local book corpus also contains source manuscripts, teaching decks, exams, assignment files, full solution material, publisher correspondence, and administrative files. Those are not automatically public-site materials.
+### Oxford: Reproducible Econometrics Using R {#oxford-course-materials}
 
-For adopted courses, instructor-only materials may be requested as described on [Teaching Materials](teaching.qmd).
+- [Book and chapter list from Oxford University Press](https://academic.oup.com/book/12399)
+- [Oxford errata](www/errata_Oxford.pdf) (PDF)
+
+### Princeton: Nonparametric Econometrics {#princeton-course-materials}
+
+- [Book from Princeton University Press](https://press.princeton.edu/books/hardcover/9780691121611/nonparametric-econometrics)
+- [Table of contents](www/pup_toc.pdf) (PDF)
+- [Chapter 1](https://assets.press.princeton.edu/chapters/s8355.pdf) (PDF)
+- [Princeton errata](www/pup_errata.pdf) (PDF)
+- [Solutions to odd-numbered questions](www/Solutions_Odd.pdf) (PDF)
+- [R code for applied questions](www/Solutions_code.zip) (ZIP)
+
+### Nonparametric Econometrics: A Primer
+
+- [Monograph](www/ECO0301.pdf) (PDF)
+- [Primer replication code](www/primer_code.zip) (ZIP)
 
 ## Package Companion Downloads
 
@@ -29,9 +42,20 @@ For adopted courses, instructor-only materials may be requested as described on 
 | [`ma` vignette](www/ma-vignette.pdf) | PDF |
 | [`hr` user manual](www/hr-manual.pdf) | PDF |
 
-## Instructor Materials
+See [R Packages](software.qmd) for current manuals and vignettes and the
+Gallery's [Older Documents](https://jeffreyracine.github.io/gallery/legacy_materials.html)
+for the earlier `np` and `crs` FAQs and vignettes.
 
-Lecture slides, assignments, exams, and solution manuals are available upon request for instructors who adopt the relevant books. Where a complete instructor solution manual is requested, please email a course syllabus and surface mailing address.
+## Instructor Access
+
+<span id="instructor-materials"></span>
+<span id="public-access-notes"></span>
+<span id="recommended-public-site-boundary"></span>
+
+If you adopt one of these books for a course, [email me](mailto:racinej@mcmaster.ca)
+to request instructor materials. Depending on the book, these may include lecture
+slides, assignments, exams, and a full solution manual. For a full solution
+manual, please include your course syllabus and postal mailing address.
 
 ## Related Sites
 

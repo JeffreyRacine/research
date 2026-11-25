@@ -8,7 +8,7 @@ Pointers, companion materials, and software links for nonparametric econometrics
 :::
 
 ::: {.quick-note}
-This auxiliary site complements my [McMaster profile](https://experts.mcmaster.ca/display/racinej). For working examples and current package-oriented code, see the [Gallery of Code](https://jeffreyracine.github.io/gallery/).
+For institutional information, see my [McMaster profile](https://experts.mcmaster.ca/display/racinej). For runnable R examples, see the [Gallery of Code](https://jeffreyracine.github.io/gallery/).
 :::
 
 ## At A Glance
@@ -18,7 +18,7 @@ This auxiliary site complements my [McMaster profile](https://experts.mcmaster.c
 ::: {.home-card}
 ### Books
 
-Companion pointers for the Cambridge, Oxford, and Princeton books, including errata, public code archives, tables of contents, and instructor-material notes.
+Find the Cambridge, Oxford, and Princeton books, with links to publisher pages, companion code, and errata.
 
 [Books and monographs](books.qmd)
 :::
@@ -40,7 +40,7 @@ A guide to how the books, articles, examples, and R packages fit together across
 ::: {.home-card}
 ### Reader Pathways
 
-Short routes through the corpus for students, instructors, applied researchers, package users, and method developers.
+Starting points for students, instructors, applied researchers, package users, and method developers.
 
 [Reader pathways](pathways.qmd)
 :::
@@ -58,36 +58,22 @@ Current links for `np`, `npRmpi`, `crs`, and legacy package materials, with CRAN
 
 ::: {.column width="33%"}
 ::: {.home-card}
-### Teaching
+### Teaching and Downloads
 
-Public downloads and a clear note on instructor-only materials for adopted courses, without mixing private course files into the public site.
+Download companion code, errata, manuals, and selected solutions, or find out how to request instructor materials.
 
-[Teaching materials](teaching.qmd)
+[Teaching and downloads](resources.qmd)
 :::
 :::
 ::::
 
-:::: {.columns}
-::: {.column width="50%"}
-::: {.home-card}
-### Downloads
-
-Local PDFs, code archives, errata, manuals, and teaching-adjacent resources gathered from the older research page.
-
-[Downloads and teaching](resources.qmd)
-:::
-:::
-
-::: {.column width="50%"}
 ::: {.home-card}
 ### Gallery
 
-The Gallery is the code-first companion for worked examples, package-oriented snippets, and current usage notes.
+Find worked examples and runnable R scripts for `np`, `npRmpi`, and `crs`.
 
 [Gallery of Code](https://jeffreyracine.github.io/gallery/)
 :::
-:::
-::::
 
 ## Research Thread
 
@@ -96,8 +82,6 @@ Much of the material collected here is tied to three overlapping themes:
 - nonparametric and semiparametric econometric methods for mixed continuous and categorical data;
 - reproducible computational econometrics in R, from core R workflows to robust inference and time series;
 - software implementation, documentation, and applied workflows around `np`, `npRmpi`, and `crs`.
-
-The companion [Gallery of Code](https://jeffreyracine.github.io/gallery/) is the practical example layer. This research site is the bibliographic and resource layer: book links, package references, auxiliary downloads, and durable pointers.
 
 ## Navigation Guidance
 

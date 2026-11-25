@@ -3,9 +3,9 @@ title: "Research Contributions Map"
 bibliography: references.bib
 ---
 
-## How The Corpus Fits Together
+## Books and Software by Topic {#how-the-corpus-fits-together}
 
-This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.
+Use this table to find a reference or R function for the method you want to use.
 
 | Topic | Primary Sources | Software Entry Points |
 |---|---|---|
@@ -21,7 +21,7 @@ This site collects a research and software corpus rather than a single book comp
 
 ## Reading Paths
 
-For audience-specific routes through the corpus, see [Reader Pathways](pathways.qmd).
+For starting points tailored to students, instructors, and researchers, see [Reader Pathways](pathways.qmd).
 
 ### For Nonparametric Econometrics
 
@@ -29,26 +29,12 @@ Start with Li and Racine [-@li_racine_2007] for the broad theoretical foundation
 
 ### For Reproducible Econometrics
 
-Start with Racine [-@racine_oxford_2019] for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. Use the [Downloads and Teaching](resources.qmd) page for public errata and companion code.
+Start with Racine [-@racine_oxford_2019] for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. See [Teaching and Downloads](resources.qmd) for errata and companion code.
 
 ### For Package Users
 
 Use the [R Packages](software.qmd) page for current package links, package versions, CRAN/manual/vignette pointers, and GitHub source repositories. Use the [Gallery of Code](https://jeffreyracine.github.io/gallery/) for worked examples and current package-oriented snippets.
 
-## Public Versus Instructor Materials
+## For Instructors
 
-The public site should surface durable public materials: publisher links, errata, companion code, public manuals, vignettes, package articles, and selected solution material that is already intended for public use.
-
-Instructor-only material, including full solutions manuals, exams, assignments, and private slide decks for adopting instructors, should be described here but not published directly unless explicitly intended for public distribution.
-
-## Site Maintenance Guidance
-
-For future updates, this Research site should stay organized around durable reader questions:
-
-- Which book or package should I start with?
-- Where are the public companion files?
-- Which software implements a given method family?
-- Which materials are public, and which require an instructor request?
-- How does this site relate to the package Gallery?
-
-The Gallery can stay code-first; this site should stay corpus-first.
+See [Teaching and Downloads](resources.qmd) for book companion files and [how to request instructor materials](resources.qmd#instructor-access).

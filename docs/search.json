@@ -2,67 +2,56 @@
   {
     "objectID": "resources.html",
     "href": "resources.html",
-    "title": "Downloads and Teaching",
+    "title": "Teaching and Downloads",
     "section": "",
-    "text": "Resource\nType\n\n\n\n\nNonparametric Econometrics: A Primer\nPDF\n\n\nPrimer replication code\nZIP\n\n\nOxford errata\nPDF\n\n\nPrinceton table of contents\nPDF\n\n\nPrinceton errata\nPDF\n\n\nSolutions to odd-numbered Princeton questions\nPDF\n\n\nApplied-question R code\nZIP",
+    "text": "Find companion files for each book, package documentation, and instructions for requesting instructor materials.",
     "crumbs": [
       "Research",
-      "Downloads and Teaching"
+      "Teaching and Downloads"
     ]
   },
   {
     "objectID": "resources.html#book-companion-downloads",
     "href": "resources.html#book-companion-downloads",
-    "title": "Downloads and Teaching",
-    "section": "",
-    "text": "Resource\nType\n\n\n\n\nNonparametric Econometrics: A Primer\nPDF\n\n\nPrimer replication code\nZIP\n\n\nOxford errata\nPDF\n\n\nPrinceton table of contents\nPDF\n\n\nPrinceton errata\nPDF\n\n\nSolutions to odd-numbered Princeton questions\nPDF\n\n\nApplied-question R code\nZIP",
+    "title": "Teaching and Downloads",
+    "section": "Book Companion Downloads",
+    "text": "Book Companion Downloads\n\nCambridge: Advanced Nonparametric Econometrics\n\nBook and chapter list from Cambridge University Press\nPublisher excerpt (PDF)\n\n\n\nOxford: Reproducible Econometrics Using R\n\nBook and chapter list from Oxford University Press\nOxford errata (PDF)\n\n\n\nPrinceton: Nonparametric Econometrics\n\nBook from Princeton University Press\nTable of contents (PDF)\nChapter 1 (PDF)\nPrinceton errata (PDF)\nSolutions to odd-numbered questions (PDF)\nR code for applied questions (ZIP)\n\n\n\nNonparametric Econometrics: A Primer\n\nMonograph (PDF)\nPrimer replication code (ZIP)",
     "crumbs": [
       "Research",
-      "Downloads and Teaching"
-    ]
-  },
-  {
-    "objectID": "resources.html#public-access-notes",
-    "href": "resources.html#public-access-notes",
-    "title": "Downloads and Teaching",
-    "section": "Public Access Notes",
-    "text": "Public Access Notes\nThe downloads above are the public companion resources currently surfaced by this site. The larger local book corpus also contains source manuscripts, teaching decks, exams, assignment files, full solution material, publisher correspondence, and administrative files. Those are not automatically public-site materials.\nFor adopted courses, instructor-only materials may be requested as described on Teaching Materials.",
-    "crumbs": [
-      "Research",
-      "Downloads and Teaching"
+      "Teaching and Downloads"
     ]
   },
   {
     "objectID": "resources.html#package-companion-downloads",
     "href": "resources.html#package-companion-downloads",
-    "title": "Downloads and Teaching",
+    "title": "Teaching and Downloads",
     "section": "Package Companion Downloads",
-    "text": "Package Companion Downloads\n\n\n\nResource\nType\n\n\n\n\nEntropy vignette R code\nR script\n\n\nma user manual\nPDF\n\n\nma vignette\nPDF\n\n\nhr user manual\nPDF",
+    "text": "Package Companion Downloads\n\n\n\nResource\nType\n\n\n\n\nEntropy vignette R code\nR script\n\n\nma user manual\nPDF\n\n\nma vignette\nPDF\n\n\nhr user manual\nPDF\n\n\n\nSee R Packages for current manuals and vignettes and the Gallery’s Older Documents for the earlier np and crs FAQs and vignettes.",
     "crumbs": [
       "Research",
-      "Downloads and Teaching"
+      "Teaching and Downloads"
     ]
   },
   {
-    "objectID": "resources.html#instructor-materials",
-    "href": "resources.html#instructor-materials",
-    "title": "Downloads and Teaching",
-    "section": "Instructor Materials",
-    "text": "Instructor Materials\nLecture slides, assignments, exams, and solution manuals are available upon request for instructors who adopt the relevant books. Where a complete instructor solution manual is requested, please email a course syllabus and surface mailing address.",
+    "objectID": "resources.html#instructor-access",
+    "href": "resources.html#instructor-access",
+    "title": "Teaching and Downloads",
+    "section": "Instructor Access",
+    "text": "Instructor Access\n  \nIf you adopt one of these books for a course, email me to request instructor materials. Depending on the book, these may include lecture slides, assignments, exams, and a full solution manual. For a full solution manual, please include your course syllabus and postal mailing address.",
     "crumbs": [
       "Research",
-      "Downloads and Teaching"
+      "Teaching and Downloads"
     ]
   },
   {
     "objectID": "resources.html#related-sites",
     "href": "resources.html#related-sites",
-    "title": "Downloads and Teaching",
+    "title": "Teaching and Downloads",
     "section": "Related Sites",
     "text": "Related Sites\n\nGallery of Code\nMcMaster profile\nnp on CRAN\nnpRmpi on CRAN\ncrs on CRAN",
     "crumbs": [
       "Research",
-      "Downloads and Teaching"
+      "Teaching and Downloads"
     ]
   },
   {
@@ -92,7 +81,7 @@
     "href": "software.html#np-and-nprmpi",
     "title": "R Packages",
     "section": "np and npRmpi",
-    "text": "np and npRmpi\nThe np package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.\nnpRmpi is the MPI-aware companion to np for larger jobs and explicit message-passing workflows.\n\nPackage Pointers\n\nnp on CRAN\nnpRmpi on CRAN\nnp changelog on CRAN\nnpRmpi changelog on CRAN\nnp package page (documentation, vignettes, materials)\nnp reference manual\nnpRmpi package page (documentation, vignette, materials)\nnpRmpi reference manual\nnp source repository\nnpRmpi source branch\nGallery examples for np, npRmpi, and crs\n\n\nThe original package article is Hayfield and Racine (2008). See also the October 2007 R News article PDF, the current entropy vignette on CRAN, and the accompanying R code.\nReviews appeared in the Journal of Applied Econometrics for np and npRmpi.\n\n\n\n\n\n\nNoteCurrent plotting interface\n\n\n\nThe current np / npRmpi release uses plot controls such as errors, bootstrap, interval, band, data.rug, and data.overlay. Here, interval selects the construction and band selects the coverage scope. The Gallery of Code reflects that current public plotting surface.\n\n\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Functions\nNotes\n\n\n\n\nKernel regression\nnpreg, npregbw\nConditional mean estimation and prediction for mixed data.\n\n\nUnconditional density/distribution\nnpudens, npudensbw, npudist, npudistbw\nDensity and distribution estimation with continuous and discrete variables.\n\n\nConditional density/distribution\nnpcdens, npcdensbw, npcdist, npcdistbw\nConditional PDF/CDF workflows, including quantile-related use cases.\n\n\nQuantile regression\nnpqreg\nNonparametric conditional quantiles derived from conditional distribution machinery.\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nPartially linear, single-index, and smooth-coefficient model families.\n\n\nSpecification and inference\npackage tests and vignettes\nEntropy, significance, and related inferential procedures.\n\n\n\nnpRmpi is the parallel sibling for larger jobs and MPI-aware workflows. It should be viewed as a companion implementation for computationally intensive tasks, not as a separate methodology.",
+    "text": "np and npRmpi\nThe np package implements nonparametric and semiparametric kernel-based methods in R, including kernel regression, density estimation, conditional density estimation, distribution methods, quantiles, and inferential procedures for mixed data. It handles continuous, unordered factor, and ordered factor data in a unified smoothing framework.\nnpRmpi is the MPI-aware companion to np for larger jobs and explicit message-passing workflows.\n\nPackage Pointers\n\nnp on CRAN\nnpRmpi on CRAN\nnp changelog on CRAN\nnpRmpi changelog on CRAN\nnp package page (documentation, vignettes, materials)\nnp reference manual\nnpRmpi package page (documentation, vignette, materials)\nnpRmpi reference manual\nnp source repository\nnpRmpi source branch\nGallery examples for np, npRmpi, and crs\n\n\nThe original package article is Hayfield and Racine (2008). See also the October 2007 R News article PDF, the current entropy vignette on CRAN, and the accompanying R code.\nReviews appeared in the Journal of Applied Econometrics for np and npRmpi.\n\n\n\n\n\n\nNoteCurrent plotting interface\n\n\n\nThe current np / npRmpi release uses plot controls such as errors, bootstrap, interval, band, data.rug, and data.overlay. Here, interval selects the construction and band selects the coverage scope. See Plotting and Intervals for examples.\n\n\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Functions\nNotes\n\n\n\n\nKernel regression\nnpreg, npregbw\nConditional mean estimation and prediction for mixed data.\n\n\nUnconditional density/distribution\nnpudens, npudensbw, npudist, npudistbw\nDensity and distribution estimation with continuous and discrete variables.\n\n\nConditional density/distribution\nnpcdens, npcdensbw, npcdist, npcdistbw\nConditional PDF/CDF workflows, including quantile-related use cases.\n\n\nQuantile regression\nnpqreg\nNonparametric conditional quantiles derived from conditional distribution machinery.\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nPartially linear, single-index, and smooth-coefficient model families.\n\n\nSpecification and inference\npackage tests and vignettes\nEntropy, significance, and related inferential procedures.\n\n\n\nnpRmpi is the parallel sibling for larger jobs and MPI-aware workflows. It should be viewed as a companion implementation for computationally intensive tasks, not as a separate methodology.",
     "crumbs": [
       "Research",
       "R Packages"
@@ -136,7 +125,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "This site is hosted on GitHub Pages and is linked to from my main academic and professional profile.\nFor current institutional information, see my McMaster profile. For package-oriented examples and current code snippets, see the Gallery of Code.\nYou can contact me at racinej@mcmaster.ca.\nThis Research site is intended as the corpus-level companion to my books and software. It points readers to public book resources, software documentation, package repositories, and teaching-material request instructions.\nAggregated, privacy-preserving site-usage indicators are available for readers interested in the reach of these public resources.\n\n\n\n Back to top",
+    "text": "This site brings together my books, companion files, and statistical software.\nFor current institutional information, see my McMaster profile. For package-oriented examples and current code snippets, see the Gallery of Code.\nYou can contact me at racinej@mcmaster.ca.\nSee Teaching and Downloads for companion files and instructor access, or R Packages for manuals, vignettes, and source code.\nAggregated, privacy-preserving site-usage indicators are available for readers interested in the reach of these public resources.\n\n\n\n Back to top",
     "crumbs": [
       "Research",
       "About"
@@ -147,7 +136,7 @@
     "href": "corpus.html",
     "title": "Research Contributions Map",
     "section": "",
-    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
+    "text": "Use this table to find a reference or R function for the method you want to use.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
     "crumbs": [
       "Research",
       "Research Contributions Map"
@@ -158,7 +147,7 @@
     "href": "corpus.html#how-the-corpus-fits-together",
     "title": "Research Contributions Map",
     "section": "",
-    "text": "This site collects a research and software corpus rather than a single book companion page. The most useful way to navigate it is by topic.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
+    "text": "Use this table to find a reference or R function for the method you want to use.\n\n\n\n\n\n\n\n\nTopic\nPrimary Sources\nSoftware Entry Points\n\n\n\n\nMixed-data kernel smoothing\nPrinceton theory, Cambridge advanced treatment\nnp, npRmpi\n\n\nKernel density, distribution, and quantiles\nPrinceton, Cambridge\nnpudens, npudist, npcdens, npcdist, npqreg\n\n\nConditional mean and regression\nPrinceton, Cambridge\nnpreg, npregbw, predict, plot\n\n\nSemiparametric models\nCambridge, Princeton\nnpplreg, npindex, npscoef\n\n\nEndogeneity and IV-style nonparametric regression\nCambridge, Princeton\nnpregiv routes where applicable\n\n\nRegression splines and categorical predictors\nOxford spline primer, crs article\ncrs, crs-package documentation\n\n\nReproducible computation in R\nOxford, Cambridge setup chapters\nR, RStudio, TeX, Git, Quarto/bookdown workflows\n\n\nRobust inference, resampling, model uncertainty\nOxford\nboot, model averaging materials, legacy ma\n\n\nLarge-data and parallel execution\nPackage vignettes, npRmpi examples\nnpRmpi, MPI profile/attach/session workflows",
     "crumbs": [
       "Research",
       "Research Contributions Map"
@@ -169,98 +158,21 @@
     "href": "corpus.html#reading-paths",
     "title": "Research Contributions Map",
     "section": "Reading Paths",
-    "text": "Reading Paths\nFor audience-specific routes through the corpus, see Reader Pathways.\n\nFor Nonparametric Econometrics\nStart with Li and Racine (2007) for the broad theoretical foundation, then use Racine (2019a) for a replicable R-centered treatment of advanced topics. The np package article (2008) and package vignettes connect these methods to day-to-day R workflows.\n\n\nFor Reproducible Econometrics\nStart with Racine (2019b) for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. Use the Downloads and Teaching page for public errata and companion code.\n\n\nFor Package Users\nUse the R Packages page for current package links, package versions, CRAN/manual/vignette pointers, and GitHub source repositories. Use the Gallery of Code for worked examples and current package-oriented snippets.",
+    "text": "Reading Paths\nFor starting points tailored to students, instructors, and researchers, see Reader Pathways.\n\nFor Nonparametric Econometrics\nStart with Li and Racine (2007) for the broad theoretical foundation, then use Racine (2019a) for a replicable R-centered treatment of advanced topics. The np package article (2008) and package vignettes connect these methods to day-to-day R workflows.\n\n\nFor Reproducible Econometrics\nStart with Racine (2019b) for reproducible R workflows, robust inference, time series, model uncertainty, and related computational tools. See Teaching and Downloads for errata and companion code.\n\n\nFor Package Users\nUse the R Packages page for current package links, package versions, CRAN/manual/vignette pointers, and GitHub source repositories. Use the Gallery of Code for worked examples and current package-oriented snippets.",
     "crumbs": [
       "Research",
       "Research Contributions Map"
     ]
   },
   {
-    "objectID": "corpus.html#public-versus-instructor-materials",
-    "href": "corpus.html#public-versus-instructor-materials",
+    "objectID": "corpus.html#for-instructors",
+    "href": "corpus.html#for-instructors",
     "title": "Research Contributions Map",
-    "section": "Public Versus Instructor Materials",
-    "text": "Public Versus Instructor Materials\nThe public site should surface durable public materials: publisher links, errata, companion code, public manuals, vignettes, package articles, and selected solution material that is already intended for public use.\nInstructor-only material, including full solutions manuals, exams, assignments, and private slide decks for adopting instructors, should be described here but not published directly unless explicitly intended for public distribution.",
+    "section": "For Instructors",
+    "text": "For Instructors\nSee Teaching and Downloads for book companion files and how to request instructor materials.",
     "crumbs": [
       "Research",
       "Research Contributions Map"
-    ]
-  },
-  {
-    "objectID": "corpus.html#site-maintenance-guidance",
-    "href": "corpus.html#site-maintenance-guidance",
-    "title": "Research Contributions Map",
-    "section": "Site Maintenance Guidance",
-    "text": "Site Maintenance Guidance\nFor future updates, this Research site should stay organized around durable reader questions:\n\nWhich book or package should I start with?\nWhere are the public companion files?\nWhich software implements a given method family?\nWhich materials are public, and which require an instructor request?\nHow does this site relate to the package Gallery?\n\nThe Gallery can stay code-first; this site should stay corpus-first.",
-    "crumbs": [
-      "Research",
-      "Research Contributions Map"
-    ]
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching Materials",
-    "section": "",
-    "text": "Instructor materials are available upon request for adopted courses where appropriate. These may include lecture slides, assignments, exams, and solution manuals.\nFor full instructor solution materials, please email a course syllabus and surface mailing address. Public companion files remain linked on Downloads and Teaching.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
-    ]
-  },
-  {
-    "objectID": "teaching.html#instructor-access",
-    "href": "teaching.html#instructor-access",
-    "title": "Teaching Materials",
-    "section": "",
-    "text": "Instructor materials are available upon request for adopted courses where appropriate. These may include lecture slides, assignments, exams, and solution manuals.\nFor full instructor solution materials, please email a course syllabus and surface mailing address. Public companion files remain linked on Downloads and Teaching.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
-    ]
-  },
-  {
-    "objectID": "teaching.html#cambridge-course-materials",
-    "href": "teaching.html#cambridge-course-materials",
-    "title": "Teaching Materials",
-    "section": "Cambridge Course Materials",
-    "text": "Cambridge Course Materials\nThe Cambridge corpus includes manuscript chapters, question files, R code, slides, exams, and supplementary archives for An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics. The public site should emphasize:\n\npublisher and citation links;\npublic companion code archives;\ntopic-level chapter guidance;\ninstructor-material availability by request.\n\nFull solution manuals and exam/assignment banks should remain request-only unless explicitly released.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
-    ]
-  },
-  {
-    "objectID": "teaching.html#oxford-course-materials",
-    "href": "teaching.html#oxford-course-materials",
-    "title": "Teaching Materials",
-    "section": "Oxford Course Materials",
-    "text": "Oxford Course Materials\nThe Oxford corpus includes book manuscript files, R appendices, questions and answers, time-series material, robust inference material, model uncertainty material, and supplementary files for Reproducible Econometrics Using R. The public site should emphasize:\n\nerrata;\npublic reproducible-code downloads;\nthe role of R, RStudio, TeX, Git, and reproducible workflows;\ninstructor-material availability by request.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
-    ]
-  },
-  {
-    "objectID": "teaching.html#princeton-course-materials",
-    "href": "teaching.html#princeton-course-materials",
-    "title": "Teaching Materials",
-    "section": "Princeton Course Materials",
-    "text": "Princeton Course Materials\nThe Princeton corpus includes book source, errata, examples, exercises, solutions, and applied code for Nonparametric Econometrics: Theory and Practice. Publicly surfaced materials include:\n\ntable of contents;\nChapter 1 from the publisher;\nerrata;\nsolutions to odd-numbered questions;\napplied-question R code.\n\nComplete instructor solutions remain available by request.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
-    ]
-  },
-  {
-    "objectID": "teaching.html#recommended-public-site-boundary",
-    "href": "teaching.html#recommended-public-site-boundary",
-    "title": "Teaching Materials",
-    "section": "Recommended Public Site Boundary",
-    "text": "Recommended Public Site Boundary\nFor the public Research site, keep these categories visible:\n\npublic PDFs and code archives;\npublisher pages and citation links;\npackage manuals and vignettes;\ntopic maps connecting books to software;\nclear instructions for instructors requesting restricted material.\n\nKeep these categories out of direct public download unless explicitly approved:\n\nfull instructor solutions;\nexams and assignment banks;\nprivate correspondence, contracts, royalty material, forms, and administrative files;\ndraft review comments or internal production notes.",
-    "crumbs": [
-      "Research",
-      "Teaching Materials"
     ]
   },
   {
@@ -268,7 +180,7 @@
     "href": "books.html",
     "title": "Books and Monographs",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -279,7 +191,7 @@
     "href": "books.html#books",
     "title": "Books and Monographs",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nInstructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -290,7 +202,7 @@
     "href": "books.html#topic-guides",
     "title": "Books and Monographs",
     "section": "Topic Guides",
-    "text": "Topic Guides\n\nCambridge: Advanced Nonparametric Econometrics\nThe Cambridge book is the most direct companion for modern np / npRmpi work. Its manuscript source covers:\n\nR, RStudio, TeX, Git, and reproducible book workflows;\ndiscrete probability, continuous density and distribution functions, and mixed-data density/distribution methods;\nconditional moment functions, conditional mean regression, conditional variance, conditional density and distribution functions;\nsemiparametric conditional mean models and conditional mean models with endogenous predictors;\ncomputational considerations and practicum material.\n\nPublic-facing companion files are listed on Downloads and Teaching. Instructor-only teaching materials remain available by request.\n\n\nOxford: Reproducible Econometrics Using R\nThe Oxford book is the broad reproducible-computation companion. Its source structure covers:\n\nR, RStudio, TeX, and Git workflows;\nmaximum likelihood estimation and inference;\nrobust parametric estimation and robust inference, including bootstrap and jackknife material;\nmodel uncertainty and model averaging;\nlinear time series methods, including ARIMA, random walks, unit roots, and spurious relationships;\nregression splines and quadratic programming.\n\nThis book is the natural bridge between econometric practice and the reproducible workflow conventions reflected in the package ecosystem.\n\n\nPrinceton: Nonparametric Econometrics\nThe Princeton book remains the theory-and-practice foundation for many estimators implemented in np and npRmpi. The local book corpus includes source and companion material for kernel density, conditional density, CDF/quantile material, censored models, endogenous dependent variables, panel material, mixed smoothing, testing, and applied examples.\nPublic companion files currently surfaced here include the table of contents, errata, Chapter 1, odd-question solutions, and applied-question code.",
+    "text": "Topic Guides\n\nCambridge: Advanced Nonparametric Econometrics\nThe Cambridge book connects nonparametric econometric methods to examples in R. It covers:\n\nR, RStudio, TeX, Git, and reproducible book workflows;\ndiscrete probability, continuous density and distribution functions, and mixed-data density/distribution methods;\nconditional moment functions, conditional mean regression, conditional variance, conditional density and distribution functions;\nsemiparametric conditional mean models and conditional mean models with endogenous predictors;\ncomputational considerations and practicum material.\n\nSee Cambridge companion resources for the chapter list and a sample chapter excerpt.\n\n\nOxford: Reproducible Econometrics Using R\nThe Oxford book shows how to carry out and document econometric analyses in R. It covers:\n\nR, RStudio, TeX, and Git workflows;\nmaximum likelihood estimation and inference;\nrobust parametric estimation and robust inference, including bootstrap and jackknife material;\nmodel uncertainty and model averaging;\nlinear time series methods, including ARIMA, random walks, unit roots, and spurious relationships;\nregression splines and quadratic programming.\n\nSee Oxford companion resources for the chapter list and errata.\n\n\nPrinceton: Nonparametric Econometrics\nThe Princeton book provides the theoretical foundation for many estimators in np and npRmpi. Topics include density and distribution estimation, quantiles, censored models, endogenous dependent variables, panel data, smoothing for mixed data, and specification testing.\nSee Princeton Companion Files for a sample chapter, selected solutions, and R code.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -323,7 +235,7 @@
     "href": "books.html#princeton-companion-files",
     "title": "Books and Monographs",
     "section": "Princeton Companion Files",
-    "text": "Princeton Companion Files\n\nChapter 1\nSolutions to odd-numbered questions\nR code for applied questions\n\nA solution manual containing code and answers to all questions is available to instructors upon request. Please email a course syllabus and surface mailing address.",
+    "text": "Princeton Companion Files\n\nChapter 1\nSolutions to odd-numbered questions\nR code for applied questions\n\nInstructors who adopt the book can request the full solution manual.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -345,7 +257,7 @@
     "href": "index.html#at-a-glance",
     "title": "Jeffrey S. Racine Research",
     "section": "At A Glance",
-    "text": "At A Glance\n\n\n\nBooks\nCompanion pointers for the Cambridge, Oxford, and Princeton books, including errata, public code archives, tables of contents, and instructor-material notes.\nBooks and monographs\n\n\n\nResearch Contributions Map\nA guide to how the books, articles, examples, and R packages fit together across kernel methods, splines, mixed data, and reproducible computation.\nResearch contributions map\n\n\n\n\n\n\nReader Pathways\nShort routes through the corpus for students, instructors, applied researchers, package users, and method developers.\nReader pathways\n\n\n\nSoftware\nCurrent links for np, npRmpi, crs, and legacy package materials, with CRAN, GitHub, manuals, vignettes, and review articles.\nR packages\n\n\n\nTeaching\nPublic downloads and a clear note on instructor-only materials for adopted courses, without mixing private course files into the public site.\nTeaching materials\n\n\n\n\n\n\nDownloads\nLocal PDFs, code archives, errata, manuals, and teaching-adjacent resources gathered from the older research page.\nDownloads and teaching\n\n\n\nGallery\nThe Gallery is the code-first companion for worked examples, package-oriented snippets, and current usage notes.\nGallery of Code",
+    "text": "At A Glance\n\n\n\nBooks\nFind the Cambridge, Oxford, and Princeton books, with links to publisher pages, companion code, and errata.\nBooks and monographs\n\n\n\nResearch Contributions Map\nA guide to how the books, articles, examples, and R packages fit together across kernel methods, splines, mixed data, and reproducible computation.\nResearch contributions map\n\n\n\n\n\n\nReader Pathways\nStarting points for students, instructors, applied researchers, package users, and method developers.\nReader pathways\n\n\n\nSoftware\nCurrent links for np, npRmpi, crs, and legacy package materials, with CRAN, GitHub, manuals, vignettes, and review articles.\nR packages\n\n\n\nTeaching and Downloads\nDownload companion code, errata, manuals, and selected solutions, or find out how to request instructor materials.\nTeaching and downloads\n\n\n\n\nGallery\nFind worked examples and runnable R scripts for np, npRmpi, and crs.\nGallery of Code",
     "crumbs": [
       "Research",
       "Overview"
@@ -356,7 +268,7 @@
     "href": "index.html#research-thread",
     "title": "Jeffrey S. Racine Research",
     "section": "Research Thread",
-    "text": "Research Thread\nMuch of the material collected here is tied to three overlapping themes:\n\nnonparametric and semiparametric econometric methods for mixed continuous and categorical data;\nreproducible computational econometrics in R, from core R workflows to robust inference and time series;\nsoftware implementation, documentation, and applied workflows around np, npRmpi, and crs.\n\nThe companion Gallery of Code is the practical example layer. This research site is the bibliographic and resource layer: book links, package references, auxiliary downloads, and durable pointers.",
+    "text": "Research Thread\nMuch of the material collected here is tied to three overlapping themes:\n\nnonparametric and semiparametric econometric methods for mixed continuous and categorical data;\nreproducible computational econometrics in R, from core R workflows to robust inference and time series;\nsoftware implementation, documentation, and applied workflows around np, npRmpi, and crs.",
     "crumbs": [
       "Research",
       "Overview"
@@ -422,7 +334,7 @@
     "href": "pathways.html",
     "title": "Reader Pathways",
     "section": "",
-    "text": "Different readers arrive with different questions. These pathways point to the most useful first stops without requiring a full tour of the site.\n\n\nStart with the book that matches the course level.\n\nFor nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.\nFor reproducible applied econometrics, begin with the Oxford book.\nUse Downloads and Teaching for public errata, code archives, and companion PDFs.\nUse the Gallery of Code when you want runnable examples tied to np, npRmpi, and crs.\n\n\n\n\nUse this site to identify the public companion surface, then request restricted materials when appropriate.\n\nReview Books and Monographs for book-specific companion notes.\nReview Teaching Materials for the public/instructor-only boundary.\nPublicly linked resources include errata, selected companion code, selected solutions, and package documentation.\nFull instructor solution materials, exams, assignments, and slide banks remain request-only unless explicitly released.\n\n\n\n\nStart from the empirical task, then move to the relevant book and package.\n\nFor mixed continuous/categorical kernel smoothing, start with np and the Princeton/Cambridge material.\nFor large computational jobs, use npRmpi as the MPI-aware companion to np.\nFor categorical regression splines and quantile regression splines, start with crs and the Oxford spline material.\nUse the Gallery for current worked examples and this Research site for durable references, errata, and citation paths.\n\n\n\n\nStart with the software page, then move outward to examples and theory.\n\nUse R Packages for current package versions, CRAN links, GitHub repositories, manuals, and vignettes.\nUse the Gallery of Code for working examples and package usage notes.\nUse the Research Contributions Map when you want to connect a function family to its book-level method background.\nCite the relevant package article, book, or manual depending on the workflow.\n\n\n\n\nStart with the theory and implementation relationship.\n\nUse Li and Racine (2007) for the broad theory-and-practice foundation.\nUse Racine (2019) for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.\nUse the np source repository and the npRmpi source branch to inspect implementation details.\nTreat np as the serial source-of-truth implementation and npRmpi as the MPI-aware sibling for parallel execution.\n\n\n\n\nStart from the artifact you used.\n\nCite the relevant book when the method, theory, or exposition came from the book corpus.\nCite Hayfield and Racine (2008) for the np package article.\nCite Nie and Racine (2012) for the crs package article.\nUse package manuals and CRAN/GitHub pages for current software-version details.",
+    "text": "Different readers arrive with different questions. These pathways point to the most useful first stops without requiring a full tour of the site.\n\n\nStart with the book that matches the course level.\n\nFor nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.\nFor reproducible applied econometrics, begin with the Oxford book.\nUse Teaching and Downloads for errata, code archives, and companion PDFs.\nUse the Gallery of Code when you want runnable examples tied to np, npRmpi, and crs.\n\n\n\n\n\nUse Books and Monographs to choose a text for your course.\nFind companion code, errata, and selected solutions under Teaching and Downloads.\nIf you adopt a book, see Instructor Access to request materials such as slides, exams, and full solutions.\n\n\n\n\nStart from the empirical task, then move to the relevant book and package.\n\nFor mixed continuous/categorical kernel smoothing, start with np and the Princeton/Cambridge material.\nFor large computational jobs, use npRmpi as the MPI-aware companion to np.\nFor categorical regression splines and quantile regression splines, start with crs and the Oxford spline material.\nUse the Gallery of Code for worked examples and Books and Monographs for references and errata.\n\n\n\n\nStart with the software page, then move outward to examples and theory.\n\nUse R Packages for current package versions, CRAN links, GitHub repositories, manuals, and vignettes.\nUse the Gallery of Code for working examples and package usage notes.\nUse the Research Contributions Map when you want to connect a function family to its book-level method background.\nCite the relevant package article, book, or manual depending on the workflow.\n\n\n\n\nStart with the theory and implementation relationship.\n\nUse Li and Racine (2007) for the broad theory-and-practice foundation.\nUse Racine (2019) for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.\nCompare the serial np source with the MPI-enabled npRmpi source.\n\n\n\n\nStart with the book, package, or manual you used.\n\nCite the relevant book for methods, theory, or exposition you drew from it.\nCite Hayfield and Racine (2008) for the np package article.\nCite Nie and Racine (2012) for the crs package article.\nUse package manuals and CRAN/GitHub pages for current software-version details.",
     "crumbs": [
       "Research",
       "Reader Pathways"
@@ -433,7 +345,7 @@
     "href": "pathways.html#choose-a-starting-point",
     "title": "Reader Pathways",
     "section": "",
-    "text": "Different readers arrive with different questions. These pathways point to the most useful first stops without requiring a full tour of the site.\n\n\nStart with the book that matches the course level.\n\nFor nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.\nFor reproducible applied econometrics, begin with the Oxford book.\nUse Downloads and Teaching for public errata, code archives, and companion PDFs.\nUse the Gallery of Code when you want runnable examples tied to np, npRmpi, and crs.\n\n\n\n\nUse this site to identify the public companion surface, then request restricted materials when appropriate.\n\nReview Books and Monographs for book-specific companion notes.\nReview Teaching Materials for the public/instructor-only boundary.\nPublicly linked resources include errata, selected companion code, selected solutions, and package documentation.\nFull instructor solution materials, exams, assignments, and slide banks remain request-only unless explicitly released.\n\n\n\n\nStart from the empirical task, then move to the relevant book and package.\n\nFor mixed continuous/categorical kernel smoothing, start with np and the Princeton/Cambridge material.\nFor large computational jobs, use npRmpi as the MPI-aware companion to np.\nFor categorical regression splines and quantile regression splines, start with crs and the Oxford spline material.\nUse the Gallery for current worked examples and this Research site for durable references, errata, and citation paths.\n\n\n\n\nStart with the software page, then move outward to examples and theory.\n\nUse R Packages for current package versions, CRAN links, GitHub repositories, manuals, and vignettes.\nUse the Gallery of Code for working examples and package usage notes.\nUse the Research Contributions Map when you want to connect a function family to its book-level method background.\nCite the relevant package article, book, or manual depending on the workflow.\n\n\n\n\nStart with the theory and implementation relationship.\n\nUse Li and Racine (2007) for the broad theory-and-practice foundation.\nUse Racine (2019) for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.\nUse the np source repository and the npRmpi source branch to inspect implementation details.\nTreat np as the serial source-of-truth implementation and npRmpi as the MPI-aware sibling for parallel execution.\n\n\n\n\nStart from the artifact you used.\n\nCite the relevant book when the method, theory, or exposition came from the book corpus.\nCite Hayfield and Racine (2008) for the np package article.\nCite Nie and Racine (2012) for the crs package article.\nUse package manuals and CRAN/GitHub pages for current software-version details.",
+    "text": "Different readers arrive with different questions. These pathways point to the most useful first stops without requiring a full tour of the site.\n\n\nStart with the book that matches the course level.\n\nFor nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.\nFor reproducible applied econometrics, begin with the Oxford book.\nUse Teaching and Downloads for errata, code archives, and companion PDFs.\nUse the Gallery of Code when you want runnable examples tied to np, npRmpi, and crs.\n\n\n\n\n\nUse Books and Monographs to choose a text for your course.\nFind companion code, errata, and selected solutions under Teaching and Downloads.\nIf you adopt a book, see Instructor Access to request materials such as slides, exams, and full solutions.\n\n\n\n\nStart from the empirical task, then move to the relevant book and package.\n\nFor mixed continuous/categorical kernel smoothing, start with np and the Princeton/Cambridge material.\nFor large computational jobs, use npRmpi as the MPI-aware companion to np.\nFor categorical regression splines and quantile regression splines, start with crs and the Oxford spline material.\nUse the Gallery of Code for worked examples and Books and Monographs for references and errata.\n\n\n\n\nStart with the software page, then move outward to examples and theory.\n\nUse R Packages for current package versions, CRAN links, GitHub repositories, manuals, and vignettes.\nUse the Gallery of Code for working examples and package usage notes.\nUse the Research Contributions Map when you want to connect a function family to its book-level method background.\nCite the relevant package article, book, or manual depending on the workflow.\n\n\n\n\nStart with the theory and implementation relationship.\n\nUse Li and Racine (2007) for the broad theory-and-practice foundation.\nUse Racine (2019) for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.\nCompare the serial np source with the MPI-enabled npRmpi source.\n\n\n\n\nStart with the book, package, or manual you used.\n\nCite the relevant book for methods, theory, or exposition you drew from it.\nCite Hayfield and Racine (2008) for the np package article.\nCite Nie and Racine (2012) for the crs package article.\nUse package manuals and CRAN/GitHub pages for current software-version details.",
     "crumbs": [
       "Research",
       "Reader Pathways"
@@ -444,18 +356,7 @@
     "href": "pathways.html#fast-routes-by-topic",
     "title": "Reader Pathways",
     "section": "Fast Routes By Topic",
-    "text": "Fast Routes By Topic\n\n\n\nIf you need…\nStart Here\nThen Go To\n\n\n\n\nA first nonparametric econometrics reference\nPrinceton book\nCambridge book, np package\n\n\nReplicable R-centered econometrics\nOxford book\nGallery examples\n\n\nMixed-data kernel regression\nnpreg / npregbw\nPrinceton and Cambridge regression chapters\n\n\nDensity, distribution, and quantiles\nnpudens, npudist, npcdens, npcdist, npqreg\nPrinceton and Cambridge probability/density material\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nCambridge semiparametric chapters\n\n\nRegression splines\ncrs\nOxford spline primer and crs article\n\n\nParallel kernel computation\nnpRmpi\nPackage demos and Gallery scaling notes\n\n\nPublic companion downloads\nDownloads and Teaching\nTeaching Materials",
-    "crumbs": [
-      "Research",
-      "Reader Pathways"
-    ]
-  },
-  {
-    "objectID": "pathways.html#site-roles",
-    "href": "pathways.html#site-roles",
-    "title": "Reader Pathways",
-    "section": "Site Roles",
-    "text": "Site Roles\nUse this site as the durable research map. Use the Gallery as the active code-example layer. Use CRAN, package manuals, and GitHub repositories for current software installation and source details.",
+    "text": "Fast Routes By Topic\n\n\n\nIf you need…\nStart Here\nThen Go To\n\n\n\n\nA first nonparametric econometrics reference\nPrinceton book\nCambridge book, np package\n\n\nReplicable R-centered econometrics\nOxford book\nGallery examples\n\n\nMixed-data kernel regression\nnpreg / npregbw\nPrinceton and Cambridge regression chapters\n\n\nDensity, distribution, and quantiles\nnpudens, npudist, npcdens, npcdist, npqreg\nPrinceton and Cambridge probability/density material\n\n\nSemiparametric models\nnpplreg, npindex, npscoef\nCambridge semiparametric chapters\n\n\nRegression splines\ncrs\nOxford spline primer and crs article\n\n\nParallel kernel computation\nnpRmpi\nPackage demos and Gallery scaling notes\n\n\nBook companion downloads\nTeaching and Downloads\nInstructor Access",
     "crumbs": [
       "Research",
       "Reader Pathways"

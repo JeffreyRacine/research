@@ -49,13 +49,13 @@ ISBN: 9787301249673.
 :::
 ::::
 
-Instructor materials for adopted courses, including slides, assignments, exams, and solution manuals, are available upon request where noted by the publisher companion material.
+See [Teaching and Downloads](resources.qmd) for companion files and [how to request instructor materials](resources.qmd#instructor-access).
 
 ## Topic Guides
 
 ### Cambridge: Advanced Nonparametric Econometrics
 
-The Cambridge book is the most direct companion for modern `np` / `npRmpi` work. Its manuscript source covers:
+The Cambridge book connects nonparametric econometric methods to examples in R. It covers:
 
 - R, RStudio, TeX, Git, and reproducible book workflows;
 - discrete probability, continuous density and distribution functions, and mixed-data density/distribution methods;
@@ -63,11 +63,11 @@ The Cambridge book is the most direct companion for modern `np` / `npRmpi` work.
 - semiparametric conditional mean models and conditional mean models with endogenous predictors;
 - computational considerations and practicum material.
 
-Public-facing companion files are listed on [Downloads and Teaching](resources.qmd). Instructor-only teaching materials remain available by request.
+See [Cambridge companion resources](resources.qmd#cambridge-course-materials) for the chapter list and a sample chapter excerpt.
 
 ### Oxford: Reproducible Econometrics Using R
 
-The Oxford book is the broad reproducible-computation companion. Its source structure covers:
+The Oxford book shows how to carry out and document econometric analyses in R. It covers:
 
 - R, RStudio, TeX, and Git workflows;
 - maximum likelihood estimation and inference;
@@ -76,13 +76,13 @@ The Oxford book is the broad reproducible-computation companion. Its source stru
 - linear time series methods, including ARIMA, random walks, unit roots, and spurious relationships;
 - regression splines and quadratic programming.
 
-This book is the natural bridge between econometric practice and the reproducible workflow conventions reflected in the package ecosystem.
+See [Oxford companion resources](resources.qmd#oxford-course-materials) for the chapter list and errata.
 
 ### Princeton: Nonparametric Econometrics
 
-The Princeton book remains the theory-and-practice foundation for many estimators implemented in `np` and `npRmpi`. The local book corpus includes source and companion material for kernel density, conditional density, CDF/quantile material, censored models, endogenous dependent variables, panel material, mixed smoothing, testing, and applied examples.
+The Princeton book provides the theoretical foundation for many estimators in `np` and `npRmpi`. Topics include density and distribution estimation, quantiles, censored models, endogenous dependent variables, panel data, smoothing for mixed data, and specification testing.
 
-Public companion files currently surfaced here include the table of contents, errata, Chapter 1, odd-question solutions, and applied-question code.
+See [Princeton Companion Files](#princeton-companion-files) for a sample chapter, selected solutions, and R code.
 
 ## Monograph
 
@@ -99,8 +99,8 @@ An edited Russian translation appeared as Racine, J.S. (2008), "[Nonparametric E
 
 ## Princeton Companion Files
 
-- [Chapter 1](https://press.princeton.edu/chapters/s8355.pdf)
+- [Chapter 1](https://assets.press.princeton.edu/chapters/s8355.pdf)
 - [Solutions to odd-numbered questions](www/Solutions_Odd.pdf)
 - [R code for applied questions](www/Solutions_code.zip)
 
-A solution manual containing code and answers to all questions is available to instructors upon request. Please email a course syllabus and surface mailing address.
+Instructors who adopt the book can [request the full solution manual](resources.qmd#instructor-access).

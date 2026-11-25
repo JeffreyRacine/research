@@ -36,10 +36,8 @@ website:
             text: "Reader Pathways"
           - href: software.qmd
             text: "R Packages"
-          - href: teaching.qmd
-            text: "Teaching Materials"
           - href: resources.qmd
-            text: "Downloads and Teaching"
+            text: "Teaching and Downloads"
           - href: about.qmd
             text: "About"
           - href: site_usage.qmd

@@ -14,19 +14,16 @@ Start with the book that matches the course level.
 
 1. For nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.
 2. For reproducible applied econometrics, begin with the Oxford book.
-3. Use [Downloads and Teaching](resources.qmd) for public errata, code archives, and companion PDFs.
+3. Use [Teaching and Downloads](resources.qmd) for errata, code archives, and companion PDFs.
 4. Use the [Gallery of Code](https://jeffreyracine.github.io/gallery/) when you want runnable examples tied to `np`, `npRmpi`, and `crs`.
 :::
 
 ::: {.resource-card}
 ### Instructors
 
-Use this site to identify the public companion surface, then request restricted materials when appropriate.
-
-1. Review [Books and Monographs](books.qmd) for book-specific companion notes.
-2. Review [Teaching Materials](teaching.qmd) for the public/instructor-only boundary.
-3. Publicly linked resources include errata, selected companion code, selected solutions, and package documentation.
-4. Full instructor solution materials, exams, assignments, and slide banks remain request-only unless explicitly released.
+1. Use [Books and Monographs](books.qmd) to choose a text for your course.
+2. Find companion code, errata, and selected solutions under [Teaching and Downloads](resources.qmd).
+3. If you adopt a book, see [Instructor Access](resources.qmd#instructor-access) to request materials such as slides, exams, and full solutions.
 :::
 
 ::: {.resource-card}
@@ -37,7 +34,7 @@ Start from the empirical task, then move to the relevant book and package.
 1. For mixed continuous/categorical kernel smoothing, start with `np` and the Princeton/Cambridge material.
 2. For large computational jobs, use `npRmpi` as the MPI-aware companion to `np`.
 3. For categorical regression splines and quantile regression splines, start with `crs` and the Oxford spline material.
-4. Use the Gallery for current worked examples and this Research site for durable references, errata, and citation paths.
+4. Use the [Gallery of Code](https://jeffreyracine.github.io/gallery/) for worked examples and [Books and Monographs](books.qmd) for references and errata.
 :::
 
 ::: {.resource-card}
@@ -58,16 +55,15 @@ Start with the theory and implementation relationship.
 
 1. Use Li and Racine [-@li_racine_2007] for the broad theory-and-practice foundation.
 2. Use Racine [-@racine_cambridge_2019] for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.
-3. Use the `np` source repository and the `npRmpi` source branch to inspect implementation details.
-4. Treat `np` as the serial source-of-truth implementation and `npRmpi` as the MPI-aware sibling for parallel execution.
+3. Compare the serial [`np` source](https://github.com/JeffreyRacine/R-Package-np/) with the MPI-enabled [`npRmpi` source](https://github.com/JeffreyRacine/R-Package-np/tree/npRmpi).
 :::
 
 ::: {.resource-card}
 ### Readers Looking For A Citation
 
-Start from the artifact you used.
+Start with the book, package, or manual you used.
 
-1. Cite the relevant book when the method, theory, or exposition came from the book corpus.
+1. Cite the relevant book for methods, theory, or exposition you drew from it.
 2. Cite Hayfield and Racine [-@np] for the `np` package article.
 3. Cite Nie and Racine [-@Nie2012TheCP] for the `crs` package article.
 4. Use package manuals and CRAN/GitHub pages for current software-version details.
@@ -84,8 +80,4 @@ Start from the artifact you used.
 | Semiparametric models | `npplreg`, `npindex`, `npscoef` | Cambridge semiparametric chapters |
 | Regression splines | `crs` | Oxford spline primer and `crs` article |
 | Parallel kernel computation | `npRmpi` | Package demos and Gallery scaling notes |
-| Public companion downloads | [Downloads and Teaching](resources.qmd) | [Teaching Materials](teaching.qmd) |
-
-## Site Roles
-
-Use this site as the durable research map. Use the Gallery as the active code-example layer. Use CRAN, package manuals, and GitHub repositories for current software installation and source details.
+| Book companion downloads | [Teaching and Downloads](resources.qmd) | [Instructor Access](resources.qmd#instructor-access) |

@@ -103,9 +103,9 @@ Reviews appeared in the *Journal of Applied Econometrics* for [`np`](https://onl
 
 The current `np` / `npRmpi` release uses plot controls such as `errors`,
 `bootstrap`, `interval`, `band`, `data.rug`, and `data.overlay`. Here,
-`interval` selects the construction and `band` selects the coverage scope. The
-[Gallery of Code](https://jeffreyracine.github.io/gallery/) reflects
-that current public plotting surface.
+`interval` selects the construction and `band` selects the coverage scope. See
+[Plotting and Intervals](https://jeffreyracine.github.io/gallery/plotting_and_intervals.html)
+for examples.
 :::
 
 ### Method Families

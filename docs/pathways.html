@@ -198,14 +198,8 @@ div.csl-indent {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container">
-  <a href="./teaching.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Teaching Materials</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container">
   <a href="./resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Downloads and Teaching</span></a>
+ <span class="menu-text">Teaching and Downloads</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -242,7 +236,6 @@ div.csl-indent {
   <li><a href="#readers-looking-for-a-citation" id="toc-readers-looking-for-a-citation" class="nav-link" data-scroll-target="#readers-looking-for-a-citation">Readers Looking For A Citation</a></li>
   </ul></li>
   <li><a href="#fast-routes-by-topic" id="toc-fast-routes-by-topic" class="nav-link" data-scroll-target="#fast-routes-by-topic">Fast Routes By Topic</a></li>
-  <li><a href="#site-roles" id="toc-site-roles" class="nav-link" data-scroll-target="#site-roles">Site Roles</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/JeffreyRacine/research/blob/main/pathways.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
@@ -277,18 +270,16 @@ div.csl-indent {
 <ol type="1">
 <li>For nonparametric econometrics, begin with the Princeton book for foundations or the Cambridge book for the R-centered advanced treatment.</li>
 <li>For reproducible applied econometrics, begin with the Oxford book.</li>
-<li>Use <a href="./resources.html">Downloads and Teaching</a> for public errata, code archives, and companion PDFs.</li>
+<li>Use <a href="./resources.html">Teaching and Downloads</a> for errata, code archives, and companion PDFs.</li>
 <li>Use the <a href="https://jeffreyracine.github.io/gallery/">Gallery of Code</a> when you want runnable examples tied to <code>np</code>, <code>npRmpi</code>, and <code>crs</code>.</li>
 </ol>
 </section>
 <section id="instructors" class="level3 resource-card">
 <h3 class="anchored" data-anchor-id="instructors">Instructors</h3>
-<p>Use this site to identify the public companion surface, then request restricted materials when appropriate.</p>
 <ol type="1">
-<li>Review <a href="./books.html">Books and Monographs</a> for book-specific companion notes.</li>
-<li>Review <a href="./teaching.html">Teaching Materials</a> for the public/instructor-only boundary.</li>
-<li>Publicly linked resources include errata, selected companion code, selected solutions, and package documentation.</li>
-<li>Full instructor solution materials, exams, assignments, and slide banks remain request-only unless explicitly released.</li>
+<li>Use <a href="./books.html">Books and Monographs</a> to choose a text for your course.</li>
+<li>Find companion code, errata, and selected solutions under <a href="./resources.html">Teaching and Downloads</a>.</li>
+<li>If you adopt a book, see <a href="./resources.html#instructor-access">Instructor Access</a> to request materials such as slides, exams, and full solutions.</li>
 </ol>
 </section>
 <section id="applied-researchers" class="level3 resource-card">
@@ -298,7 +289,7 @@ div.csl-indent {
 <li>For mixed continuous/categorical kernel smoothing, start with <code>np</code> and the Princeton/Cambridge material.</li>
 <li>For large computational jobs, use <code>npRmpi</code> as the MPI-aware companion to <code>np</code>.</li>
 <li>For categorical regression splines and quantile regression splines, start with <code>crs</code> and the Oxford spline material.</li>
-<li>Use the Gallery for current worked examples and this Research site for durable references, errata, and citation paths.</li>
+<li>Use the <a href="https://jeffreyracine.github.io/gallery/">Gallery of Code</a> for worked examples and <a href="./books.html">Books and Monographs</a> for references and errata.</li>
 </ol>
 </section>
 <section id="package-users" class="level3 resource-card">
@@ -317,15 +308,14 @@ div.csl-indent {
 <ol type="1">
 <li>Use Li and Racine <span class="citation" data-cites="li_racine_2007">(<a href="#ref-li_racine_2007" role="doc-biblioref">2007</a>)</span> for the broad theory-and-practice foundation.</li>
 <li>Use Racine <span class="citation" data-cites="racine_cambridge_2019">(<a href="#ref-racine_cambridge_2019" role="doc-biblioref">2019</a>)</span> for an R-centered advanced treatment of conditional moments, density/distribution methods, semiparametric models, and computation.</li>
-<li>Use the <code>np</code> source repository and the <code>npRmpi</code> source branch to inspect implementation details.</li>
-<li>Treat <code>np</code> as the serial source-of-truth implementation and <code>npRmpi</code> as the MPI-aware sibling for parallel execution.</li>
+<li>Compare the serial <a href="https://github.com/JeffreyRacine/R-Package-np/"><code>np</code> source</a> with the MPI-enabled <a href="https://github.com/JeffreyRacine/R-Package-np/tree/npRmpi"><code>npRmpi</code> source</a>.</li>
 </ol>
 </section>
 <section id="readers-looking-for-a-citation" class="level3 resource-card">
 <h3 class="anchored" data-anchor-id="readers-looking-for-a-citation">Readers Looking For A Citation</h3>
-<p>Start from the artifact you used.</p>
+<p>Start with the book, package, or manual you used.</p>
 <ol type="1">
-<li>Cite the relevant book when the method, theory, or exposition came from the book corpus.</li>
+<li>Cite the relevant book for methods, theory, or exposition you drew from it.</li>
 <li>Cite Hayfield and Racine <span class="citation" data-cites="np">(<a href="#ref-np" role="doc-biblioref">2008</a>)</span> for the <code>np</code> package article.</li>
 <li>Cite Nie and Racine <span class="citation" data-cites="Nie2012TheCP">(<a href="#ref-Nie2012TheCP" role="doc-biblioref">2012</a>)</span> for the <code>crs</code> package article.</li>
 <li>Use package manuals and CRAN/GitHub pages for current software-version details.</li>
@@ -379,16 +369,12 @@ div.csl-indent {
 <td>Package demos and Gallery scaling notes</td>
 </tr>
 <tr class="even">
-<td>Public companion downloads</td>
-<td><a href="./resources.html">Downloads and Teaching</a></td>
-<td><a href="./teaching.html">Teaching Materials</a></td>
+<td>Book companion downloads</td>
+<td><a href="./resources.html">Teaching and Downloads</a></td>
+<td><a href="./resources.html#instructor-access">Instructor Access</a></td>
 </tr>
 </tbody>
 </table>
-</section>
-<section id="site-roles" class="level2">
-<h2 class="anchored" data-anchor-id="site-roles">Site Roles</h2>
-<p>Use this site as the durable research map. Use the Gallery as the active code-example layer. Use CRAN, package manuals, and GitHub repositories for current software installation and source details.</p>
 
 
 
