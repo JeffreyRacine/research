@@ -226,7 +226,7 @@ div.csl-indent {
     <h2 id="toc-title">On this page</h2>
 
   <ul>
-  <li><a href="#package-reach" id="toc-package-reach" class="nav-link active" data-scroll-target="#package-reach">Package reach</a></li>
+  <li><a href="#choose-a-package" id="toc-choose-a-package" class="nav-link active" data-scroll-target="#choose-a-package">Choose a package</a></li>
   <li><a href="#np-and-nprmpi" id="toc-np-and-nprmpi" class="nav-link" data-scroll-target="#np-and-nprmpi"><code>np</code> and <code>npRmpi</code></a>
   <ul class="collapse">
   <li><a href="#package-pointers" id="toc-package-pointers" class="nav-link" data-scroll-target="#package-pointers">Package Pointers</a></li>
@@ -237,6 +237,7 @@ div.csl-indent {
   <li><a href="#package-pointers-1" id="toc-package-pointers-1" class="nav-link" data-scroll-target="#package-pointers-1">Package Pointers</a></li>
   <li><a href="#method-families-1" id="toc-method-families-1" class="nav-link" data-scroll-target="#method-families-1">Method Families</a></li>
   </ul></li>
+  <li><a href="#package-reach" id="toc-package-reach" class="nav-link" data-scroll-target="#package-reach">Package reach</a></li>
   <li><a href="#legacy-package-materials" id="toc-legacy-package-materials" class="nav-link" data-scroll-target="#legacy-package-materials">Legacy Package Materials</a>
   <ul class="collapse">
   <li><a href="#ma" id="toc-ma" class="nav-link" data-scroll-target="#ma"><code>ma</code></a></li>
@@ -269,49 +270,13 @@ div.csl-indent {
 
 
 <p>The package versions documented here are <code>np</code> <code>0.80-3</code> and <code>npRmpi</code> <code>0.80-3</code> (published November 24, 2026), and <code>crs</code> <code>0.15-46</code> (published August 19, 2026).</p>
-<section id="package-reach" class="level2">
-<h2 class="anchored" data-anchor-id="package-reach">Package reach</h2>
-<p>These indicators complement the methodological record below by summarizing use of the three packages. They update daily without rebuilding this website.</p>
-<div class="research-package-reach" data-package-reach="" data-endpoint="https://gallery-analytics.gallery-analytics-worker.workers.dev/v1/package-reach">
-<p class="research-metrics__status" data-package-status="" role="status" aria-live="polite">
-Loading the current package summary...
-</p>
-
-<div data-package-content="" hidden="">
-<div class="research-scroll-table research-package-reach__table">
-
-<table class="caption-top">
-<thead>
-<tr class="header">
-<th rowspan="2" data-quarto-table-cell-role="th" scope="col">Package</th>
-<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">CRAN mirror downloads</th>
-<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">Latest daily CRAN position</th>
-<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">Reverse dependencies</th>
-</tr>
-<tr class="research-package-reach__subhead even">
-<th data-quarto-table-cell-role="th" scope="col">30 days</th>
-<th data-quarto-table-cell-role="th" scope="col">365 days</th>
-<th data-quarto-table-cell-role="th" scope="col">Percentile</th>
-<th data-quarto-table-cell-role="th" scope="col">Rank</th>
-<th data-quarto-table-cell-role="th" scope="col">Required</th>
-<th data-quarto-table-cell-role="th" scope="col">All</th>
-</tr>
-</thead>
-<tbody data-package-table="">
-</tbody>
-</table>
-
-</div>
-</div>
-
-<noscript>
-<p class="research-metrics__status research-metrics__status--unavailable">
-The current package summary requires JavaScript. Package profiles remain
-available from CRAN, R Observatory, and R-universe.
-</p>
-</noscript>
-</div>
-<p>Download counts are requests recorded by the <code>cloud.r-project.org</code> mirror, via <a href="https://r-hub.github.io/cranlogs/">cranlogs</a>, rather than total CRAN downloads, installations, or users. The percentile uses <a href="https://CRAN.R-project.org/package=packageRank"><code>packageRank</code></a>; reverse dependencies are direct CRAN relationships. These are indicators of reach, not software quality.</p>
+<section id="choose-a-package" class="level2">
+<h2 class="anchored" data-anchor-id="choose-a-package">Choose a package</h2>
+<ul>
+<li><strong><code>np</code></strong>: Fit kernel regressions, densities, and quantiles with continuous and categorical data. <a href="https://cran.r-project.org/web/packages/np/index.html">CRAN</a> · <a href="https://jeffreyracine.github.io/gallery/quickstarts.html#np-quickstarts">First kernel regression</a> · <a href="https://doi.org/10.18637/jss.v027.i05">Package paper</a></li>
+<li><strong><code>npRmpi</code></strong>: Run the <code>np</code> kernel workflow on larger jobs with MPI. <a href="https://cran.r-project.org/web/packages/npRmpi/index.html">CRAN</a> · <a href="https://jeffreyracine.github.io/gallery/quickstarts.html#nprmpi-quickstarts">First MPI session</a> · <a href="https://onlinelibrary.wiley.com/doi/10.1002/jae.1221/abstract">Package review</a></li>
+<li><strong><code>crs</code></strong>: Fit regression or quantile splines with continuous and categorical predictors. <a href="https://cran.r-project.org/web/packages/crs/index.html">CRAN</a> · <a href="https://jeffreyracine.github.io/gallery/quickstarts.html#crs-quickstart">First spline fit</a> · <a href="https://journal.r-project.org/archive/2012/RJ-2012-012/index.html">Package paper</a></li>
+</ul>
 </section>
 <section id="np-and-nprmpi" class="level2">
 <h2 class="anchored" data-anchor-id="np-and-nprmpi"><code>np</code> and <code>npRmpi</code></h2>
@@ -447,6 +412,50 @@ available from CRAN, R Observatory, and R-universe.
 </tbody>
 </table>
 </section>
+</section>
+<section id="package-reach" class="level2">
+<h2 class="anchored" data-anchor-id="package-reach">Package reach</h2>
+<p>These daily figures summarize downloads and reverse dependencies for the three packages.</p>
+<div class="research-package-reach" data-package-reach="" data-endpoint="https://gallery-analytics.gallery-analytics-worker.workers.dev/v1/package-reach">
+<p class="research-metrics__status" data-package-status="" role="status" aria-live="polite">
+Loading the current package summary...
+</p>
+
+<div data-package-content="" hidden="">
+<div class="research-scroll-table research-package-reach__table">
+
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th rowspan="2" data-quarto-table-cell-role="th" scope="col">Package</th>
+<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">CRAN mirror downloads</th>
+<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">Latest daily CRAN position</th>
+<th colspan="2" data-quarto-table-cell-role="th" scope="colgroup">Reverse dependencies</th>
+</tr>
+<tr class="research-package-reach__subhead even">
+<th data-quarto-table-cell-role="th" scope="col">30 days</th>
+<th data-quarto-table-cell-role="th" scope="col">365 days</th>
+<th data-quarto-table-cell-role="th" scope="col">Percentile</th>
+<th data-quarto-table-cell-role="th" scope="col">Rank</th>
+<th data-quarto-table-cell-role="th" scope="col">Required</th>
+<th data-quarto-table-cell-role="th" scope="col">All</th>
+</tr>
+</thead>
+<tbody data-package-table="">
+</tbody>
+</table>
+
+</div>
+</div>
+
+<noscript>
+<p class="research-metrics__status research-metrics__status--unavailable">
+The current package summary requires JavaScript. Package profiles remain
+available from CRAN, R Observatory, and R-universe.
+</p>
+</noscript>
+</div>
+<p>Download counts are requests recorded by the <code>cloud.r-project.org</code> mirror, via <a href="https://r-hub.github.io/cranlogs/">cranlogs</a>, rather than total CRAN downloads, installations, or users. The percentile uses <a href="https://CRAN.R-project.org/package=packageRank"><code>packageRank</code></a>; reverse dependencies are direct CRAN relationships. These are indicators of reach, not software quality.</p>
 </section>
 <section id="legacy-package-materials" class="level2">
 <h2 class="anchored" data-anchor-id="legacy-package-materials">Legacy Package Materials</h2>

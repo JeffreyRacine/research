@@ -12,7 +12,8 @@ bibliography: references.bib
 
 Racine, J.S. [-@racine_cambridge_2019], *An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R*, Cambridge University Press.
 
-[Cambridge University Press](https://www.cambridge.org/br/academic/subjects/economics/econometrics-statistics-and-mathematical-economics/introduction-advanced-theory-and-practice-nonparametric-econometrics-replicable-approach-using-r?format=HB)
+[Cambridge University Press](https://www.cambridge.org/br/academic/subjects/economics/econometrics-statistics-and-mathematical-economics/introduction-advanced-theory-and-practice-nonparametric-econometrics-replicable-approach-using-r?format=HB) ·
+[Cambridge companion resources](resources.qmd#cambridge-course-materials)
 :::
 :::
 
@@ -22,7 +23,8 @@ Racine, J.S. [-@racine_cambridge_2019], *An Introduction to the Advanced Theory 
 
 Racine, J.S. [-@racine_oxford_2019], *Reproducible Econometrics Using R*, Oxford University Press.
 
-[Oxford University Press](https://global.oup.com/academic/product/reproducible-econometrics-using-r-9780190900663) · [Errata](www/errata_Oxford.pdf)
+[Oxford University Press](https://global.oup.com/academic/product/reproducible-econometrics-using-r-9780190900663) · [Errata](www/errata_Oxford.pdf) ·
+[Oxford companion resources](resources.qmd#oxford-course-materials)
 :::
 :::
 ::::
@@ -34,7 +36,8 @@ Racine, J.S. [-@racine_oxford_2019], *Reproducible Econometrics Using R*, Oxford
 
 Li, Q. and J.S. Racine [-@li_racine_2007], *Nonparametric Econometrics: Theory and Practice*, Princeton University Press.
 
-[Princeton University Press](https://press.princeton.edu/books/hardcover/9780691121611/nonparametric-econometrics) · [Table of contents](www/pup_toc.pdf) · [Errata](www/pup_errata.pdf)
+[Princeton University Press](https://press.princeton.edu/books/hardcover/9780691121611/nonparametric-econometrics) · [Table of contents](www/pup_toc.pdf) · [Errata](www/pup_errata.pdf) ·
+[Princeton companion resources](resources.qmd#princeton-course-materials)
 :::
 :::
 
@@ -45,6 +48,8 @@ Li, Q. and J.S. Racine [-@li_racine_2007], *Nonparametric Econometrics: Theory a
 Li, Q. and J.S. Racine, *Nonparametric Econometrics: Theory and Practice*, translated edition, Peking University Press, 2015.
 
 ISBN: 9787301249673.
+
+[Original edition companion resources](resources.qmd#princeton-course-materials)
 :::
 :::
 ::::

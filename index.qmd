@@ -75,6 +75,18 @@ Find worked examples and runnable R scripts for `np`, `npRmpi`, and `crs`.
 [Gallery of Code](https://jeffreyracine.github.io/gallery/)
 :::
 
+## Selected research and code
+
+- **Nonparametric Econometrics: A Primer.** An introduction to kernel
+  estimation for mixed data, with R code to reproduce the examples.
+  [Read the monograph](www/ECO0301.pdf) · [Download replication code](www/primer_code.zip)
+- **Difference-in-differences with changing composition.** A same-data
+  robustness check of Sant'Anna and Xu's tariff-evasion application,
+  re-estimating the propensity scores and outcome regressions with `np`.
+  [Original paper](https://doi.org/10.1016/j.jeconom.2025.106147) ·
+  [Worked example](https://jeffreyracine.github.io/gallery/difference_in_differences.html) ·
+  [Download the R script](https://jeffreyracine.github.io/gallery/www/np_npRmpi/difference_in_differences/np_composition_did.R)
+
 ## Research Thread
 
 Much of the material collected here is tied to three overlapping themes:

@@ -66,11 +66,11 @@
     ]
   },
   {
-    "objectID": "software.html#package-reach",
-    "href": "software.html#package-reach",
+    "objectID": "software.html#choose-a-package",
+    "href": "software.html#choose-a-package",
     "title": "R Packages",
-    "section": "Package reach",
-    "text": "Package reach\nThese indicators complement the methodological record below by summarizing use of the three packages. They update daily without rebuilding this website.\n\n\nLoading the current package summary...\n\n\n\n\n\n\n\n\nPackage\nCRAN mirror downloads\nLatest daily CRAN position\nReverse dependencies\n\n\n30 days\n365 days\nPercentile\nRank\nRequired\nAll\n\n\n\n\n\n\n\n\n\n\n\nThe current package summary requires JavaScript. Package profiles remain\navailable from CRAN, R Observatory, and R-universe.\n\n\n\nDownload counts are requests recorded by the cloud.r-project.org mirror, via cranlogs, rather than total CRAN downloads, installations, or users. The percentile uses packageRank; reverse dependencies are direct CRAN relationships. These are indicators of reach, not software quality.",
+    "section": "Choose a package",
+    "text": "Choose a package\n\nnp: Fit kernel regressions, densities, and quantiles with continuous and categorical data. CRAN · First kernel regression · Package paper\nnpRmpi: Run the np kernel workflow on larger jobs with MPI. CRAN · First MPI session · Package review\ncrs: Fit regression or quantile splines with continuous and categorical predictors. CRAN · First spline fit · Package paper",
     "crumbs": [
       "Research",
       "R Packages"
@@ -93,6 +93,17 @@
     "title": "R Packages",
     "section": "crs",
     "text": "crs\nThe crs package implements multivariate regression splines, including quantile regression splines and support for continuous and categorical predictors.\n\nPackage Pointers\n\ncrs on CRAN\ncrs changelog on CRAN\ncrs package page (documentation, vignette, materials)\ncrs reference manual\ncrs source repository\n\n\nThe package article is Nie and Racine (2012), published in The R Journal article page and PDF.\n\nMethod Families\n\n\n\n\n\n\n\n\nFamily\nTypical Use\nNotes\n\n\n\n\nCategorical regression splines\nMixed continuous/categorical predictors\nCore crs workflow.\n\n\nQuantile regression splines\nConditional quantile surfaces\nAvailable through quantile-oriented spline routes.\n\n\nModel selection and smoothing\nData-driven spline specification\nComplements the kernel-smoothing philosophy in np.",
+    "crumbs": [
+      "Research",
+      "R Packages"
+    ]
+  },
+  {
+    "objectID": "software.html#package-reach",
+    "href": "software.html#package-reach",
+    "title": "R Packages",
+    "section": "Package reach",
+    "text": "Package reach\nThese daily figures summarize downloads and reverse dependencies for the three packages.\n\n\nLoading the current package summary...\n\n\n\n\n\n\n\n\nPackage\nCRAN mirror downloads\nLatest daily CRAN position\nReverse dependencies\n\n\n30 days\n365 days\nPercentile\nRank\nRequired\nAll\n\n\n\n\n\n\n\n\n\n\n\nThe current package summary requires JavaScript. Package profiles remain\navailable from CRAN, R Observatory, and R-universe.\n\n\n\nDownload counts are requests recorded by the cloud.r-project.org mirror, via cranlogs, rather than total CRAN downloads, installations, or users. The percentile uses packageRank; reverse dependencies are direct CRAN relationships. These are indicators of reach, not software quality.",
     "crumbs": [
       "Research",
       "R Packages"
@@ -180,7 +191,7 @@
     "href": "books.html",
     "title": "Books and Monographs",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press · Cambridge companion resources\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata · Oxford companion resources\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata · Princeton companion resources\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\nOriginal edition companion resources\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -191,7 +202,7 @@
     "href": "books.html#books",
     "title": "Books and Monographs",
     "section": "",
-    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
+    "text": "Racine, J.S. (2019a), An Introduction to the Advanced Theory and Practice of Nonparametric Econometrics: A Replicable Approach Using R, Cambridge University Press.\nCambridge University Press · Cambridge companion resources\n\n\n\n\nRacine, J.S. (2019b), Reproducible Econometrics Using R, Oxford University Press.\nOxford University Press · Errata · Oxford companion resources\n\n\n\n\n\n\n\nLi, Q. and J.S. Racine (2007), Nonparametric Econometrics: Theory and Practice, Princeton University Press.\nPrinceton University Press · Table of contents · Errata · Princeton companion resources\n\n\n\n\nLi, Q. and J.S. Racine, Nonparametric Econometrics: Theory and Practice, translated edition, Peking University Press, 2015.\nISBN: 9787301249673.\nOriginal edition companion resources\n\n\n\nSee Teaching and Downloads for companion files and how to request instructor materials.",
     "crumbs": [
       "Research",
       "Books and Monographs"
@@ -258,6 +269,17 @@
     "title": "Jeffrey S. Racine Research",
     "section": "At A Glance",
     "text": "At A Glance\n\n\n\nBooks\nFind the Cambridge, Oxford, and Princeton books, with links to publisher pages, companion code, and errata.\nBooks and monographs\n\n\n\nResearch Contributions Map\nA guide to how the books, articles, examples, and R packages fit together across kernel methods, splines, mixed data, and reproducible computation.\nResearch contributions map\n\n\n\n\n\n\nReader Pathways\nStarting points for students, instructors, applied researchers, package users, and method developers.\nReader pathways\n\n\n\nSoftware\nCurrent links for np, npRmpi, crs, and legacy package materials, with CRAN, GitHub, manuals, vignettes, and review articles.\nR packages\n\n\n\nTeaching and Downloads\nDownload companion code, errata, manuals, and selected solutions, or find out how to request instructor materials.\nTeaching and downloads\n\n\n\n\nGallery\nFind worked examples and runnable R scripts for np, npRmpi, and crs.\nGallery of Code",
+    "crumbs": [
+      "Research",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#selected-research-and-code",
+    "href": "index.html#selected-research-and-code",
+    "title": "Jeffrey S. Racine Research",
+    "section": "Selected research and code",
+    "text": "Selected research and code\n\nNonparametric Econometrics: A Primer. An introduction to kernel estimation for mixed data, with R code to reproduce the examples. Read the monograph · Download replication code\nDifference-in-differences with changing composition. A same-data robustness check of Sant’Anna and Xu’s tariff-evasion application, re-estimating the propensity scores and outcome regressions with np. Original paper · Worked example · Download the R script",
     "crumbs": [
       "Research",
       "Overview"
