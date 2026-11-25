@@ -59,7 +59,7 @@
     "href": "software.html",
     "title": "R Packages",
     "section": "",
-    "text": "The package versions documented here are np 0.80-3 and npRmpi 0.80-3 (published November 24, 2026), and crs 0.15-46 (published August 19, 2026).",
+    "text": "The package versions documented here are np 0.80-3 (published on CRAN November 24, 2026), npRmpi 0.80-3 (published on CRAN November 24, 2026), and crs 0.15-46 (published August 19, 2026).",
     "crumbs": [
       "Research",
       "R Packages"

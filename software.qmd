@@ -4,8 +4,9 @@ bibliography: references.bib
 ---
 
 The package versions documented here are `np`
-`{{< var current-releases.np.version >}}` and `npRmpi`
-`{{< var current-releases.npRmpi.version >}}` (published
+`{{< var current-releases.np.version >}}` (published on CRAN
+{{< var current-releases.np.published >}}), `npRmpi`
+`{{< var current-releases.npRmpi.version >}}` (published on CRAN
 {{< var current-releases.npRmpi.published >}}), and `crs`
 `{{< var current-releases.crs.version >}}` (published
 {{< var current-releases.crs.published >}}).
