@@ -232,7 +232,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>This page summarizes how readers are finding and using the Research site. Counts are aggregated by Cloudflare Web Analytics and refreshed automatically several times each day.</p>
+<p>These figures describe visits to the Research site. The tables cover the last 30 calendar days, or the shorter period shown below. Counts refresh every six hours and include today up to the last refresh.</p>
 <div class="research-usage" data-research-usage="" data-path-prefix="/research/" data-endpoint="https://gallery-analytics.gallery-analytics-worker.workers.dev/v1/research-summary">
 <p class="research-metrics__status" data-usage-status="" role="status" aria-live="polite">
 Loading the current usage summary...
@@ -311,10 +311,7 @@ Loading the current usage summary...
 </section>
 </div>
 
-<p class="research-metrics__sampling" data-usage-sampling="" hidden="">
-Cloudflare applied adaptive sampling to at least one displayed aggregate; the
-reported counts are sampling-adjusted estimates.
-</p>
+
 </div>
 
 <noscript>
@@ -326,8 +323,9 @@ available without it.
 </div>
 <section id="interpreting-the-counts" class="level2">
 <h2 class="anchored" data-anchor-id="interpreting-the-counts">Interpreting the counts</h2>
-<p>A <strong>page view</strong> records a successfully loaded Research page. A <strong>visit</strong> may include several page views; these are not labelled as unique visitors. Research-specific tracking began on November 22, 2026, so no earlier Research traffic is included.</p>
-<p>Cloudflare Web Analytics is browser-based and can omit readers who block JavaScript or analytics requests. Recognized bots are excluded. Countries and referring sites with fewer than five visits are not displayed, and the public summary contains no raw IP addresses, query strings, or individual visit records.</p>
+<p>A <strong>page view</strong> is a page load recorded by Cloudflare Web Analytics. A <strong>visit</strong> begins with a direct arrival or a referral from another website and may include several page views. Neither count measures unique readers.</p>
+<p>We retain daily counts for this site alone. Only intervals that Cloudflare reports as unsampled are included. Earlier sampled estimates are not added to the totals. Days follow UTC. Readers who block analytics or JavaScript may be missed, and recognized bots are excluded.</p>
+<p>Each table lists at most ten entries. A page needs five views to be named; <strong>Other pages</strong> includes all remaining views. Countries and referring sites need five visits to be listed, so their rows need not sum to total visits. The public summary contains no IP addresses or individual visit records.</p>
 <p>For package downloads and reverse dependencies, see <a href="./software.html#package-reach">R Packages</a>.</p>
 <script type="module" src="www/js/research-metrics.js"></script>
 

@@ -172,6 +172,31 @@ async function fetchJson(endpoint) {
   return response.json();
 }
 
+function showTraffic(root, summary, pathPrefix) {
+  const total = summary.totals.last30Days.pageViews;
+  const other = requireCount(summary.otherPageViews, "other page views");
+  const shown = summary.topPages.reduce((n, row) => n + row.pageViews, 0);
+  if (shown + other !== total || !summary.coverage?.length || summary.sampling.applied) {
+    throw new TypeError("Incomplete traffic summary");
+  }
+  const utc = value => new Date(value).toISOString().slice(0, 16).replace("T", " ");
+  const periods = summary.coverage.map(({ from, until }) => utc(from) + " to " + utc(until));
+  fillTable(root, "[data-table='pages']", summary.topPages, "path", "pageViews", pathPrefix);
+  const body = root.querySelector("[data-table='pages']");
+  if (!summary.topPages.length) body.replaceChildren();
+  for (const [label, count] of [["Other pages", other], ["Total", total]]) {
+    const row = body.insertRow();
+    const heading = document.createElement("th");
+    heading.scope = "row";
+    heading.textContent = label;
+    row.append(heading);
+    const cell = row.insertCell();
+    cell.className = "research-metrics__number";
+    cell.textContent = numberFormatter.format(count);
+  }
+  return " Coverage (UTC): " + periods.join("; ") + ".";
+}
+
 async function renderUsage(root) {
   const status = root.querySelector("[data-usage-status]");
   const content = root.querySelector("[data-usage-content]");
@@ -189,7 +214,7 @@ async function renderUsage(root) {
     setMetric(root, "pageviews-7", summary.totals.last7Days.pageViews);
     setMetric(root, "visits-30", summary.totals.last30Days.visits);
     setMetric(root, "pageviews-30", summary.totals.last30Days.pageViews);
-    fillTable(root, "[data-table='pages']", summary.topPages, "path", "pageViews", pathPrefix);
+    const coverage = showTraffic(root, summary, pathPrefix);
     fillTable(root, "[data-table='countries']", summary.topCountries, "country", "visits");
     fillTable(root, "[data-table='referrers']", summary.topReferrers, "host", "visits");
     const refreshed = dateFormatter.format(new Date(summary.generatedAt));
@@ -197,10 +222,7 @@ async function renderUsage(root) {
       ? `Last successful refresh: ${refreshed}. The current refresh is delayed.`
       : `Last refreshed: ${refreshed}.`;
     status.classList.toggle("research-metrics__status--stale", summary.status === "stale");
-    const sampling = root.querySelector("[data-usage-sampling]");
-    if (sampling) {
-      sampling.hidden = !summary.sampling.applied;
-    }
+    status.textContent += coverage;
     content.hidden = false;
   } catch {
     status.textContent = "The usage summary is temporarily unavailable. The rest of the site is unaffected.";
