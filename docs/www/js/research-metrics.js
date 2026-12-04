@@ -125,6 +125,18 @@ function emptyRow(message) {
   return row;
 }
 
+function pageLabel(relativePath) {
+  if (!relativePath || relativePath === "index.html") return "Home page";
+
+  // Use the same titles as the navigation, including in a local preview.
+  const path = new URL(relativePath, document.baseURI).pathname;
+  for (const link of document.querySelectorAll("#quarto-sidebar a.sidebar-link[href]")) {
+    if (link.pathname === path && link.textContent.trim()) return link.textContent.trim();
+  }
+  const name = relativePath.replace(/\.html$/i, "").replace(/[_-]+/g, " ").trim();
+  return name ? name[0].toUpperCase() + name.slice(1) : relativePath;
+}
+
 function fillTable(root, selector, rows, labelKey, metricKey, pathPrefix = null) {
   const body = root.querySelector(selector);
   if (!body) {
@@ -149,7 +161,7 @@ function fillTable(root, selector, rows, labelKey, metricKey, pathPrefix = null)
     if (pathPrefix) {
       const link = document.createElement("a");
       link.href = label;
-      link.textContent = label.slice(pathPrefix.length);
+      link.textContent = pageLabel(label.slice(pathPrefix.length));
       labelCell.append(link);
     } else {
       labelCell.textContent = label;
