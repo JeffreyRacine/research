@@ -125,6 +125,16 @@ function emptyRow(message) {
   return row;
 }
 
+const regionNames = typeof Intl.DisplayNames === "function"
+  ? new Intl.DisplayNames("en", { type: "region", fallback: "none" })
+  : null;
+
+function countryLabel(code) {
+  if (!/^[A-Z]{2}$/.test(code) || code === "XX") return code;
+  const name = regionNames?.of(code);
+  return name ? `${code} (${name})` : code;
+}
+
 function pageLabel(relativePath) {
   if (!relativePath || relativePath === "index.html") return "Home page";
 
@@ -164,7 +174,7 @@ function fillTable(root, selector, rows, labelKey, metricKey, pathPrefix = null)
       link.textContent = pageLabel(label.slice(pathPrefix.length));
       labelCell.append(link);
     } else {
-      labelCell.textContent = label;
+      labelCell.textContent = labelKey === "country" ? countryLabel(label) : label;
     }
     countCell.textContent = numberFormatter.format(requireCount(item[metricKey], `${label} count`));
     countCell.className = "research-metrics__number";
