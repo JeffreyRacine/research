@@ -194,11 +194,10 @@ async function fetchJson(endpoint) {
   return response.json();
 }
 
-function showTraffic(root, summary, pathPrefix) {
-  const total = summary.totals.last30Days.pageViews;
+function showTraffic(root, summary, total, pathPrefix) {
   const other = requireCount(summary.otherPageViews, "other page views");
   const shown = summary.topPages.reduce((n, row) => n + row.pageViews, 0);
-  if (shown + other !== total || !summary.coverage?.length || summary.sampling.applied) {
+  if (shown + other !== total || !summary.coverage?.length) {
     throw new TypeError("Incomplete traffic summary");
   }
   const utc = value => new Date(value).toISOString().slice(0, 16).replace("T", " ");
@@ -216,7 +215,36 @@ function showTraffic(root, summary, pathPrefix) {
     cell.className = "research-metrics__number";
     cell.textContent = numberFormatter.format(count);
   }
-  return " Coverage (UTC): " + periods.join("; ") + ".";
+  fillTable(root, "[data-table='countries']", summary.topCountries, "country", "visits");
+  fillTable(root, "[data-table='referrers']", summary.topReferrers, "host", "visits");
+  return "Coverage (UTC): " + periods.join("; ") + ".";
+}
+
+function configurePeriods(root, summary, pathPrefix) {
+  if (summary.sampling.applied) throw new TypeError("Expected unsampled traffic");
+  const select = root.querySelector("[data-period]");
+  const coverage = root.querySelector("[data-coverage]");
+  const display = () => {
+    const historical = select?.value === "allTime";
+    const tables = historical ? summary.allTime : summary;
+    const counts = historical ? summary.totals.allTime : summary.totals.last30Days;
+    const text = showTraffic(root, tables, counts.pageViews, pathPrefix);
+    if (coverage) coverage.textContent = text;
+  };
+
+  if (select) select.value = "last30Days";
+  display();
+  // Older cached snapshots still provide the rolling summary.
+  if (!select || !summary.allTime) return;
+  const first = new Date(summary.allTime.coverage[0].from);
+  const date = first.toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
+  root.querySelector("[data-history-start]").textContent = "Since " + date;
+  setMetric(root, "visits-all", summary.totals.allTime.visits);
+  setMetric(root, "pageviews-all", summary.totals.allTime.pageViews);
+  root.querySelector("[data-history-row]").hidden = false;
+  root.querySelector("[data-history-note]").hidden = false;
+  root.querySelector("[data-period-control]").hidden = false;
+  select.addEventListener("change", display);
 }
 
 async function renderUsage(root) {
@@ -236,15 +264,12 @@ async function renderUsage(root) {
     setMetric(root, "pageviews-7", summary.totals.last7Days.pageViews);
     setMetric(root, "visits-30", summary.totals.last30Days.visits);
     setMetric(root, "pageviews-30", summary.totals.last30Days.pageViews);
-    const coverage = showTraffic(root, summary, pathPrefix);
-    fillTable(root, "[data-table='countries']", summary.topCountries, "country", "visits");
-    fillTable(root, "[data-table='referrers']", summary.topReferrers, "host", "visits");
+    configurePeriods(root, summary, pathPrefix);
     const refreshed = dateFormatter.format(new Date(summary.generatedAt));
     status.textContent = summary.status === "stale"
       ? `Last successful refresh: ${refreshed}. The current refresh is delayed.`
       : `Last refreshed: ${refreshed}.`;
     status.classList.toggle("research-metrics__status--stale", summary.status === "stale");
-    status.textContent += coverage;
     content.hidden = false;
   } catch {
     status.textContent = "The usage summary is temporarily unavailable. The rest of the site is unaffected.";

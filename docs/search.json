@@ -334,7 +334,7 @@
     "href": "site_usage.html",
     "title": "Site Usage",
     "section": "",
-    "text": "These figures describe visits to the Research site. The tables cover the last 30 calendar days, or the shorter period shown below. Counts refresh every six hours and include today up to the last refresh.",
+    "text": "Visits and page views for the Research site refresh every six hours. Counts include today up to the last refresh.",
     "crumbs": [
       "Research",
       "Site Usage"
@@ -345,7 +345,7 @@
     "href": "site_usage.html#interpreting-the-counts",
     "title": "Site Usage",
     "section": "Interpreting the counts",
-    "text": "Interpreting the counts\nA page view is a page load recorded by Cloudflare Web Analytics. A visit begins with a direct arrival or a referral from another website and may include several page views. Neither count measures unique readers.\nWe retain daily counts for this site alone. Only intervals that Cloudflare reports as unsampled are included. Earlier sampled estimates are not added to the totals. Days follow UTC. Readers who block analytics or JavaScript may be missed, and recognized bots are excluded.\nEach table lists at most 25 entries. A page needs five views to be named; Other pages includes all remaining views. Countries and referring sites need five visits to be listed, so their rows need not sum to total visits. The public summary contains no IP addresses or individual visit records.\nFor package downloads and reverse dependencies, see R Packages.",
+    "text": "Interpreting the counts\nA page view is a page load recorded by Cloudflare Web Analytics. A visit begins with a direct arrival or a referral from another website and may include several page views. Neither count measures unique readers.\nWe retain daily counts for this site alone. Only intervals that Cloudflare reports as unsampled are included. Earlier sampled estimates are not added to the totals. Days follow UTC. Readers who block analytics or JavaScript may be missed, and recognized bots are excluded.\nFor the selected period, each detailed table lists at most 25 entries. A page needs five views to be named; Other pages includes all remaining views. Countries and referring sites need five visits to be listed, so their rows need not sum to total visits. The public summary contains no IP addresses or individual visit records.\nFor package downloads and reverse dependencies, see R Packages.",
     "crumbs": [
       "Research",
       "Site Usage"

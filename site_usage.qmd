@@ -2,9 +2,8 @@
 title: "Site Usage"
 ---
 
-These figures describe visits to the Research site. The tables cover the last
-30 calendar days, or the shorter period shown below. Counts refresh every
-six hours and include today up to the last refresh.
+Visits and page views for the Research site refresh every six hours. Counts
+include today up to the last refresh.
 
 ```{=html}
 <div class="research-usage" data-research-usage
@@ -15,24 +14,24 @@ Loading the current usage summary...
 </p>
 
 <div data-usage-content hidden>
-<div class="research-metrics__totals" aria-label="Research site usage totals">
-<dl class="research-metrics__metric">
-<dt>Visits, last 7 days</dt>
-<dd data-metric="visits-7">0</dd>
-</dl>
-<dl class="research-metrics__metric">
-<dt>Page views, last 7 days</dt>
-<dd data-metric="pageviews-7">0</dd>
-</dl>
-<dl class="research-metrics__metric">
-<dt>Visits, last 30 days</dt>
-<dd data-metric="visits-30">0</dd>
-</dl>
-<dl class="research-metrics__metric">
-<dt>Page views, last 30 days</dt>
-<dd data-metric="pageviews-30">0</dd>
-</dl>
+<table class="table" aria-label="Research site traffic summary">
+<thead><tr><th scope="col">Period</th><th scope="col" class="research-metrics__number">Visits</th><th scope="col" class="research-metrics__number">Page views</th></tr></thead>
+<tbody>
+<tr><th scope="row">Last 7 days</th><td class="research-metrics__number" data-metric="visits-7"></td><td class="research-metrics__number" data-metric="pageviews-7"></td></tr>
+<tr><th scope="row">Last 30 days</th><td class="research-metrics__number" data-metric="visits-30"></td><td class="research-metrics__number" data-metric="pageviews-30"></td></tr>
+<tr data-history-row hidden><th scope="row" data-history-start></th><td class="research-metrics__number" data-metric="visits-all"></td><td class="research-metrics__number" data-metric="pageviews-all"></td></tr>
+</tbody>
+</table>
+<p data-history-note hidden>Cumulative counts begin with the first available unsampled observations. Gaps in coverage are excluded.</p>
+
+<div data-period-control hidden>
+<label for="traffic-period">Pages, countries and referring sites</label>
+<select id="traffic-period" class="form-select w-auto mt-1 mb-2" data-period>
+<option value="last30Days" selected>Last 30 days</option>
+<option value="allTime">All available history</option>
+</select>
 </div>
+<p class="small" data-coverage aria-live="polite"></p>
 
 <h2>Most visited pages</h2>
 <div class="research-scroll-table research-metrics__table">
@@ -86,11 +85,12 @@ reports as unsampled are included. Earlier sampled estimates are not added
 to the totals. Days follow UTC. Readers who block analytics or JavaScript
 may be missed, and recognized bots are excluded.
 
-Each table lists at most 25 entries. A page needs five views to be named;
+For the selected period, each detailed table lists at most 25 entries.
+A page needs five views to be named;
 **Other pages** includes all remaining views. Countries and referring sites
 need five visits to be listed, so their rows need not sum to total visits.
 The public summary contains no IP addresses or individual visit records.
 
 For package downloads and reverse dependencies, see [R Packages](software.qmd#package-reach).
 
-<script type="module" src="www/js/research-metrics.js"></script>
+<script type="module" src="www/js/research-metrics.js?v=history"></script>
